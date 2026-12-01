@@ -31,7 +31,7 @@ const Hero1 = () => {
               </h1>
 
               <p className='text-gray-600 leading-7 text-justify text-base'>
-                GeoTech Ecosystem is a leading Rainwater Harvesting System in
+                GeoTech Ecosystem is a leading Rainwater Harvesting Company in
                 Delhi specializing in advanced rainwater harvesting solutions.
                 With a strong track record of success, we have executed over{' '}
                 <span className='font-semibold text-sky-700'>
@@ -45,12 +45,12 @@ const Hero1 = () => {
 
               <p className='text-gray-600 leading-7 text-justify text-base mt-3'>
                 At GeoTech Ecosystem, we offer Modular Rainwater Harvesting
-                System Service Provider that help our clients optimize water
-                resources and promote environmental conservation. A Rainwater
-                Harvesting System collects rooftop rainwater, stores it safely,
-                and recharges groundwater, providing a cost-effective,
-                eco-friendly water source for homes, industries, and commercial
-                properties year-round.
+                Service that help our clients optimize water resources and
+                promote environmental conservation. A Rainwater Harvesting
+                System collects rooftop rainwater, stores it safely, and
+                recharges groundwater, providing a cost-effective, eco-friendly
+                water source for homes, industries, and commercial properties
+                year-round.
               </p>
 
               {/* CTA BUTTONS */}

@@ -25,7 +25,7 @@ const Hero3 = () => {
               {/* Content */}
               <div className='space-y-3 text-gray-600 text-base md:text-md leading-7 text-justify'>
                 <p>
-                  A Rooftop Rainwater Harvesting System in Delhi intended for
+                  A Rooftop Rainwater Harvesting in Delhi intended for
                   filtration, transitory maintenance and ensuing release. It is
                   utilized in waste channel application. It is developed
                   utilizing our restrictive plastic infusion shaped boards.We
@@ -34,11 +34,11 @@ const Hero3 = () => {
 
                 <p>
                   We take pride in our position as a leading Rooftop Rainwater
-                  Harvesting System Service Provider in the industry, offering
-                  superior solutions customized to meet individual needs. If you
-                  are searching for the optimal rainwater harvesting system,
-                  feel free to contact us to explore customized offers that
-                  match your requirements.
+                  Harvesting Service Provider in the industry, offering superior
+                  solutions customized to meet individual needs. If you are
+                  searching for the optimal rainwater harvesting, feel free to
+                  contact us to explore customized offers that match your
+                  requirements.
                 </p>
               </div>
 

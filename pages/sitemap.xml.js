@@ -42,7 +42,8 @@ function generateSiteMap () {
     '/rainwater-harvesting-calculator',
     '/blogs/how-modular-rainwater-harvesting-is-revolutionizing-industrial-water-management',
     '/blogs/top-10-rainwater-harvesting-companies-in-india',
-    '/blogs/water-logging-issue-in-gurgaon'
+    '/blogs/water-logging-issue-in-gurgaon',
+    '/blogs/catch-the-rain'
   ]
 
   // Static pages

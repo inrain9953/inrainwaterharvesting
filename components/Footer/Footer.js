@@ -216,8 +216,8 @@ export default function Footer () {
         <div className='bg-green-900 border-t border-white/20'>
           <div className='max-w-7xl mx-auto px-6 py-2 text-center'>
             <span className='text-xs'>
-              © 2026 GeoTech Ecosystem - A Unit of InRain Construction Pvt Ltd.
-              All Rights Reserved.
+              © {new Date().getFullYear()} GeoTech Ecosystem - A Unit of InRain
+              Construction Pvt Ltd. All Rights Reserved.
             </span>
           </div>
         </div>

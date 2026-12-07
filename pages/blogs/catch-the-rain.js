@@ -175,17 +175,17 @@ const modularFeatures = [
 
 export default function CatchTheRainSection () {
   const data = {
-    title: `Catch the Rain India | Rainwater Harvesting Guide | InRain`,
+    title: `Catch the Rain | Rainwater Harvesting Guide | InRain`,
     desc: `Catch the Rain, Jal Jeevan Mission, Atal Jal and the National Water Mission explained,
 plus how modular rainwater harvesting helps you act.`,
     keyword:
       'Catch the Rain, Jal Shakti Abhiyan Catch the Rain, Jal Sanchay Jan Bhagidari, Jal Jeevan Mission rainwater harvesting, Atal Bhujal Yojana, National Water Mission, modular rainwater harvesting system, rooftop rainwater harvesting, groundwater recharge, rainwater harvesting tank, source sustainability, rainwater harvesting for housing societies.',
     canonical: 'https://www.inrainwaterharvesting.com/blogs/catch-the-rain',
-    ogTitle: `Catch the Rain India | Rainwater Harvesting Guide | InRain`,
+    ogTitle: `Catch the Rain | Rainwater Harvesting Guide | InRain`,
     ogDescription: `Catch the Rain, Jal Jeevan Mission, Atal Jal and the National Water Mission explained,
 plus how modular rainwater harvesting helps you act.`,
     ogUrl: 'https://www.inrainwaterharvesting.com/blogs/catch-the-rain',
-    twittertitle: `Catch the Rain India | Rainwater Harvesting Guide | InRain`,
+    twittertitle: `Catch the Rain | Rainwater Harvesting Guide | InRain`,
     twitterdescription: `Catch the Rain, Jal Jeevan Mission, Atal Jal and the National Water Mission explained,
 plus how modular rainwater harvesting helps you act.`
   }

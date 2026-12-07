@@ -9,18 +9,18 @@ import Link from 'next/link'
 
 const Water_Harvesting_System = () => {
   const data = {
-    title: 'Water Harvesting System | Sustainable Water Conservation Solution',
+    title: 'Water Harvesting System | GeoTech Ecosystem',
     desc: 'Discover water harvesting systems for sustainable water collection, storage, and groundwater recharge. Reduce water scarcity, lower water bills, and support eco-friendly water conservation for residential, commercial, and industrial use.',
     keyword:
       'water harvesting system, rainwater harvesting system, water conservation system, rainwater collection system, sustainable water management, groundwater recharge system, rooftop rainwater harvesting, water storage tank, rainwater filtration system, eco-friendly water solution, urban water conservation, commercial water harvesting, industrial water harvesting, domestic water harvesting system, stormwater management system, water saving technology, groundwater replenishment, sustainable water conservation',
     canonical: 'https://www.inrainwaterharvesting.com/water-harvesting-system',
     ogTitle:
-      'Water Harvesting System | Sustainable Water Conservation Solution',
+      'Water Harvesting System | GeoTech Ecosystem',
     ogDescription:
       'Discover water harvesting systems for sustainable water collection, storage, and groundwater recharge. Reduce water scarcity, lower water bills, and support eco-friendly water conservation for residential, commercial, and industrial use.',
     ogUrl: 'https://www.inrainwaterharvesting.com/water-harvesting-system',
     twittertitle:
-      'Water Harvesting System | Sustainable Water Conservation Solution',
+      'Water Harvesting System | GeoTech Ecosystem',
     twitterdescription:
       'Discover water harvesting systems for sustainable water collection, storage, and groundwater recharge. Reduce water scarcity, lower water bills, and support eco-friendly water conservation for residential, commercial, and industrial use.'
   }

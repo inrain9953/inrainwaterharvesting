@@ -10,20 +10,20 @@ import Footer from '@/components/Footer/Footer'
 const ModularRainwaterHarvestingSystem = () => {
   const data = {
     title:
-      'Modular Rainwater Harvesting System | Smart & Sustainable Water Management',
+      'Modular Rainwater Harvesting System | GeoTech Ecosystem',
     desc: 'Discover modular rainwater harvesting systems for efficient water collection, storage, and reuse. Explore scalable, eco-friendly, and cost-effective solutions for residential, commercial, and industrial water conservation.',
     keyword:
       'modular rainwater harvesting system, modular rainwater harvesting, rainwater harvesting system, modular water storage system, rainwater conservation system, sustainable water management, rooftop rainwater harvesting, underground rainwater storage, rainwater filtration system, modular tank system, groundwater recharge system, eco-friendly water solution, commercial rainwater harvesting, industrial rainwater harvesting, residential rainwater harvesting, prefabricated rainwater harvesting system, water saving technology, stormwater management, rainwater harvesting service provider',
     canonical:
       'https://www.inrainwaterharvesting.com/modular-rainwater-harvesting-system',
     ogTitle:
-      'Modular Rainwater Harvesting System | Smart & Sustainable Water Management',
+      'Modular Rainwater Harvesting System | GeoTech Ecosystem',
     ogDescription:
       'Discover modular rainwater harvesting systems for efficient water collection, storage, and reuse. Explore scalable, eco-friendly, and cost-effective solutions for residential, commercial, and industrial water conservation.',
     ogUrl:
       'https://www.inrainwaterharvesting.com/modular-rainwater-harvesting-system',
     twittertitle:
-      'Modular Rainwater Harvesting System | Smart & Sustainable Water Management',
+      'Modular Rainwater Harvesting System | GeoTech Ecosystem',
     twitterdescription:
       'Discover modular rainwater harvesting systems for efficient water collection, storage, and reuse. Explore scalable, eco-friendly, and cost-effective solutions for residential, commercial, and industrial water conservation.'
   }

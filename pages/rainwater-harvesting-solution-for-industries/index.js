@@ -9,21 +9,19 @@ import Footer from '@/components/Footer/Footer'
 
 const RainwaterHarvestingSolutionForIndustries = () => {
   const data = {
-    title:
-      'Rainwater Harvesting Solution for Industries | Sustainable Industrial Water Management',
+    title: 'Rainwater Harvesting Solution for Industries | GeoTech Ecosystem',
     desc: 'Discover rainwater harvesting solutions for industries to reduce water costs, improve water conservation, manage stormwater, and support sustainable industrial water management with customized systems and expert support.',
     keyword:
       'rainwater harvesting solution for industries, industrial rainwater harvesting, industrial water management system, rainwater harvesting for factories, stormwater management for industries, rooftop rainwater harvesting for industries, industrial water conservation, groundwater recharge system, industrial rainwater collection system, sustainable water management, water recycling and reuse system, industrial stormwater management, rainwater harvesting company, commercial rainwater harvesting, eco-friendly water conservation, industrial water saving solutions, rainwater harvesting system supplier, industrial water sustainability',
     canonical:
       'https://www.inrainwaterharvesting.com/rainwater-harvesting-solution-for-industries',
-    ogTitle:
-      'Rainwater Harvesting Solution for Industries | Sustainable Industrial Water Management',
+    ogTitle: 'Rainwater Harvesting Solution for Industries | GeoTech Ecosystem',
     ogDescription:
       'Discover rainwater harvesting solutions for industries to reduce water costs, improve water conservation, manage stormwater, and support sustainable industrial water management with customized systems and expert support.',
     ogUrl:
       'https://www.inrainwaterharvesting.com/rainwater-harvesting-solution-for-industries',
     twittertitle:
-      'Rainwater Harvesting Solution for Industries | Sustainable Industrial Water Management',
+      'Rainwater Harvesting Solution for Industries | GeoTech Ecosystem',
     twitterdescription:
       'Discover rainwater harvesting solutions for industries to reduce water costs, improve water conservation, manage stormwater, and support sustainable industrial water management with customized systems and expert support.'
   }

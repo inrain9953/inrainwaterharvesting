@@ -9,21 +9,18 @@ import Link from 'next/link'
 
 const New_Technology_Of_Rainwater_Harvesting = () => {
   const data = {
-    title:
-      'New Technology of Rainwater Harvesting: Smart & Sustainable Water Solutions',
+    title: 'New Technology of Rainwater Harvesting',
     desc: 'Explore new technology in rainwater harvesting, including modular systems, advanced filtration, IoT monitoring, and groundwater recharge solutions for efficient and sustainable water conservation.',
     keyword:
       'new technology of rainwater harvesting, advanced rainwater harvesting system, smart rainwater harvesting, modular rainwater harvesting system, rainwater harvesting technology, IoT rainwater harvesting, rainwater filtration technology, sustainable water conservation, groundwater recharge system, smart water management, modern rainwater harvesting, underground modular tank system, water saving technology, urban rainwater harvesting, eco-friendly water solutions, rainwater storage technology, automated water monitoring system, innovative rainwater harvesting solutions',
     canonical:
       'https://www.inrainwaterharvesting.com/new-technology-of-rainwater-harvesting',
-    ogTitle:
-      'New Technology of Rainwater Harvesting: Smart & Sustainable Water Solutions',
+    ogTitle: 'New Technology of Rainwater Harvesting',
     ogDescription:
       'Explore new technology in rainwater harvesting, including modular systems, advanced filtration, IoT monitoring, and groundwater recharge solutions for efficient and sustainable water conservation.',
     ogUrl:
       'https://www.inrainwaterharvesting.com/new-technology-of-rainwater-harvesting',
-    twittertitle:
-      'New Technology of Rainwater Harvesting: Smart & Sustainable Water Solutions',
+    twittertitle: 'New Technology of Rainwater Harvesting',
     twitterdescription:
       'Explore new technology in rainwater harvesting, including modular systems, advanced filtration, IoT monitoring, and groundwater recharge solutions for efficient and sustainable water conservation.'
   }

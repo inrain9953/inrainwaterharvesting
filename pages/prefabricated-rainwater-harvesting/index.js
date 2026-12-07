@@ -9,21 +9,18 @@ import Link from 'next/link'
 
 const Prefabricated_Rainwater_Harvesting = () => {
   const data = {
-    title:
-      'Prefabricated Rainwater Harvesting | Modular Water Storage & Conservation',
+    title: 'Prefabricated Rainwater Harvesting | GeoTech Ecosystem',
     desc: 'Discover prefabricated rainwater harvesting systems for efficient water collection, storage, and reuse. Reduce water bills, support groundwater recharge, and adopt sustainable water conservation with modular rainwater harvesting solutions.',
     keyword:
       'prefabricated rainwater harvesting, prefabricated rainwater harvesting system, modular rainwater harvesting system, rainwater harvesting solution',
     canonical:
       'https://www.inrainwaterharvesting.com/prefabricated-rainwater-harvesting',
-    ogTitle:
-      'Prefabricated Rainwater Harvesting | Modular Water Storage & Conservation',
+    ogTitle: 'Prefabricated Rainwater Harvesting | GeoTech Ecosystem',
     ogDescription:
       'Discover prefabricated rainwater harvesting systems for efficient water collection, storage, and reuse. Reduce water bills, support groundwater recharge, and adopt sustainable water conservation with modular rainwater harvesting solutions.',
     ogUrl:
       'https://www.inrainwaterharvesting.com/prefabricated-rainwater-harvesting',
-    twittertitle:
-      'Prefabricated Rainwater Harvesting | Modular Water Storage & Conservation',
+    twittertitle: 'Prefabricated Rainwater Harvesting | GeoTech Ecosystem',
     twitterdescription:
       'Discover prefabricated rainwater harvesting systems for efficient water collection, storage, and reuse. Reduce water bills, support groundwater recharge, and adopt sustainable water conservation with modular rainwater harvesting solutions.'
   }

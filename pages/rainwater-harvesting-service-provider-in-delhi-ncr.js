@@ -488,20 +488,20 @@ export default function RainwaterHarvestingDelhiNCR () {
 
   const data = {
     title:
-      'Rainwater Harvesting Service Provider in Delhi NCR | GeoTech Ecosystem',
+      'Rainwater Harvesting Service Provider in Delhi NCR',
     desc: 'GeoTech Ecosystem provides reliable rainwater harvesting solutions across Delhi NCR, including groundwater recharge, modular systems, filtration and stormwater management.',
     keyword:
       'Rainwater harvesting company in Delhi NCR, Rainwater harvesting services Delhi, Rainwater harvesting in Gurgaon, Rainwater harvesting in Noida, rainwater harvesting system, rooftop rainwater harvesting, rainwater collection system, rainwater filtration system, groundwater recharge system, modular rainwater harvesting, commercial water management, water conservation, rainwater harvesting India',
     canonical:
       'https://www.inrainwaterharvesting.com/rainwater-harvesting-service-provider-in-delhi-ncr',
     ogTitle:
-      'Rainwater Harvesting Service Provider in Delhi NCR | GeoTech Ecosystem',
+      'Rainwater Harvesting Service Provider in Delhi NCR',
     ogDescription:
       'GeoTech Ecosystem provides reliable rainwater harvesting solutions across Delhi NCR, including groundwater recharge, modular systems, filtration and stormwater management.',
     ogUrl:
       'https://www.inrainwaterharvesting.com/rainwater-harvesting-service-provider-in-delhi-ncr',
     twittertitle:
-      'Rainwater Harvesting Service Provider in Delhi NCR | GeoTech Ecosystem',
+      'Rainwater Harvesting Service Provider in Delhi NCR',
     twitterdescription:
       'GeoTech Ecosystem provides reliable rainwater harvesting solutions across Delhi NCR, including groundwater recharge, modular systems, filtration and stormwater management.'
   }

@@ -9,21 +9,18 @@ import Footer from '@/components/Footer/Footer'
 
 const StormWaterManagementCompany = () => {
   const data = {
-    title:
-      'Storm Water Management Company | Sustainable Drainage & Water Management Solutions',
+    title: 'Storm Water Management Company | GeoTech Ecosystem',
     desc: 'Looking for a storm water management company? Explore sustainable stormwater solutions including drainage systems, groundwater recharge, bioswales, permeable pavements, and flood management for residential, commercial, industrial, and urban projects.',
     keyword:
       'storm water management company, stormwater management company, storm water management system, stormwater drainage solutions, sustainable stormwater management, urban flood management, groundwater recharge system, rainwater harvesting company, permeable pavement solutions, bioswale system, green infrastructure water management, stormwater runoff management, urban drainage system, flood prevention solutions, stormwater treatment system, commercial stormwater management, industrial stormwater management, storm water management company in Delhi',
     canonical:
       'https://www.inrainwaterharvesting.com/storm-water-management-company',
-    ogTitle:
-      'Storm Water Management Company | Sustainable Drainage & Water Management Solutions',
+    ogTitle: 'Storm Water Management Company | GeoTech Ecosystem',
     ogDescription:
       'Looking for a storm water management company? Explore sustainable stormwater solutions including drainage systems, groundwater recharge, bioswales, permeable pavements, and flood management for residential, commercial, industrial, and urban projects.',
     ogUrl:
       'https://www.inrainwaterharvesting.com/storm-water-management-company',
-    twittertitle:
-      'Storm Water Management Company | Sustainable Drainage & Water Management Solutions',
+    twittertitle: 'Storm Water Management Company | GeoTech Ecosystem',
     twitterdescription:
       'Looking for a storm water management company? Explore sustainable stormwater solutions including drainage systems, groundwater recharge, bioswales, permeable pavements, and flood management for residential, commercial, industrial, and urban projects.'
   }

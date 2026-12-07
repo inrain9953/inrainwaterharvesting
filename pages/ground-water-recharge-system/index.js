@@ -9,20 +9,17 @@ import Link from 'next/link'
 
 const Ground_Water_Recharge_System = () => {
   const data = {
-    title:
-      'Ground Water Recharge System | Rainwater Recharge & Water Conservation',
+    title: 'Ground Water Recharge System | GeoTech Ecosystem',
     desc: 'Discover ground water recharge systems for replenishing underground water levels through rainwater harvesting, filtration, and recharge structures. Improve water conservation, reduce flooding, and support sustainable ground water management.',
     keyword:
       'ground water recharge system, ground water recharge system, rainwater recharge system, ground water replenishment, water conservation system, aquifer recharge system, borewell recharge system, recharge pit system, rainwater harvesting recharge, underground water recharge, sustainable water management, modular recharge system, ground water restoration, recharge trench system, urban water conservation, eco-friendly water solution, water recharge technology, rainwater filtration system',
     canonical:
       'https://www.inrainwaterharvesting.com/ground-water-recharge-system',
-    ogTitle:
-      'Ground Water Recharge System | Rainwater Recharge & Water Conservation',
+    ogTitle: 'Ground Water Recharge System | GeoTech Ecosystem',
     ogDescription:
       'Discover ground water recharge systems for replenishing underground water levels through rainwater harvesting, filtration, and recharge structures. Improve water conservation, reduce flooding, and support sustainable ground water management.',
     ogUrl: 'https://www.inrainwaterharvesting.com/ground-water-recharge-system',
-    twittertitle:
-      'Ground Water Recharge System | Rainwater Recharge & Water Conservation',
+    twittertitle: 'Ground Water Recharge System | GeoTech Ecosystem',
     twitterdescription:
       'Discover ground water recharge systems for replenishing underground water levels through rainwater harvesting, filtration, and recharge structures. Improve water conservation, reduce flooding, and support sustainable ground water management.'
   }
@@ -68,10 +65,10 @@ const Ground_Water_Recharge_System = () => {
                 {/* LEFT CONTENT */}
                 <div className='space-y-3 text-gray-600 text-base md:text-md leading-7 text-justify'>
                   <p>
-                    A ground water recharge system is an effective method used to
-                    replenish underground water levels by allowing rainwater or
-                    surface water to percolate into the soil. It plays a crucial
-                    role in maintaining the balance of the water cycle,
+                    A ground water recharge system is an effective method used
+                    to replenish underground water levels by allowing rainwater
+                    or surface water to percolate into the soil. It plays a
+                    crucial role in maintaining the balance of the water cycle,
                     especially in urban and industrial areas where excessive
                     water extraction has led to declining ground water levels.
                   </p>
@@ -100,7 +97,10 @@ const Ground_Water_Recharge_System = () => {
 
                   <p>
                     One of the main benefits of a{' '}
-                    <Link className='font-semibold text-green-500 hover:text-sky-500' href='/'>
+                    <Link
+                      className='font-semibold text-green-500 hover:text-sky-500'
+                      href='/'
+                    >
                       ground water Recharge System
                     </Link>{' '}
                     is the restoration of depleted aquifers. It helps improve

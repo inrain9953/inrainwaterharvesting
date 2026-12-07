@@ -9,21 +9,18 @@ import Link from 'next/link'
 
 const Rainwater_Harvesting_Suppliers = () => {
   const data = {
-    title:
-      'Rainwater Harvesting Suppliers | Sustainable Water Management Solutions',
+    title: 'Rainwater Harvesting Suppliers | GeoTech Ecosystem',
     desc: 'Looking for reliable rainwater harvesting suppliers? Discover expert solutions, high-quality tanks, filters, pumps, and customized rainwater harvesting systems for residential, commercial, and industrial water conservation needs.',
     keyword:
       'rainwater harvesting suppliers, rainwater harvesting system supplier, rainwater harvesting company, water conservation solutions',
     canonical:
       'https://www.inrainwaterharvesting.com/rainwater-harvesting-suppliers',
-    ogTitle:
-      'Rainwater Harvesting Suppliers | Sustainable Water Management Solutions',
+    ogTitle: 'Rainwater Harvesting Suppliers | GeoTech Ecosystem',
     ogDescription:
       'Looking for reliable rainwater harvesting suppliers? Discover expert solutions, high-quality tanks, filters, pumps, and customized rainwater harvesting systems for residential, commercial, and industrial water conservation needs.',
     ogUrl:
       'https://www.inrainwaterharvesting.com/rainwater-harvesting-suppliers',
-    twittertitle:
-      'Rainwater Harvesting Suppliers | Sustainable Water Management Solutions',
+    twittertitle: 'Rainwater Harvesting Suppliers | GeoTech Ecosystem',
     twitterdescription:
       'Looking for reliable rainwater harvesting suppliers? Discover expert solutions, high-quality tanks, filters, pumps, and customized rainwater harvesting systems for residential, commercial, and industrial water conservation needs.'
   }

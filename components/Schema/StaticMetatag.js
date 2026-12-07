@@ -4,7 +4,6 @@ const StaticMetatag = ({ data }) => {
   return (
     <Head>
       <title>{data.title}</title>
-      <meta charSet='UTF-8' />
       <meta name='author' content='GeoTech Ecosystem' />
       <meta name='viewport' content='width=device-width, initial-scale=1.0' />
       <meta name='robots' content='index, follow' />
@@ -12,11 +11,11 @@ const StaticMetatag = ({ data }) => {
       <meta property='og:locale' content='en_IN' />
       <meta name='description' content={data.desc} />
       <meta name='keywords' content={data.keyword} />
-      <meta rel='canonical' href={data.canonical} />
+      <link rel='canonical' href={data.canonical} key='canonical' />
       <meta property='og:title' content={data.ogTitle} />
       <meta
         property='og:image'
-        content='https://inrainwaterharvesting.com/banner2.jpg'
+        content='https://www.inrainwaterharvesting.com/banner2.jpg'
       />
       <meta
         property='og:image:alt'
@@ -31,7 +30,7 @@ const StaticMetatag = ({ data }) => {
         name='google-site-verification'
         content='PbDVyrzTtY0TXIc1bKpuhHLByOKSJEhYPGZ95GZtMyk'
       />
-      <link rel='icon' href='/favicon.ico' />
+      <link rel='icon' href='/favicon.ico' sizes='any' />
       <link
         rel='apple-touch-icon'
         sizes='180x180'

@@ -89,9 +89,9 @@ const Hero1 = () => {
                       ISO 9001 : 2015
                     </span>
 
-                    <h4 className='font-bold text-gray-900 text-lg'>
+                    <span className='font-bold text-gray-900 text-lg'>
                       Certified Company
-                    </h4>
+                    </span>
                   </div>
                 </div>
               </div>
@@ -114,9 +114,9 @@ const Hero1 = () => {
                       Solution Provider
                     </span>
 
-                    <h4 className='font-bold text-gray-900 text-lg'>
+                    <span className='font-bold text-gray-900 text-lg'>
                       Best Industrial Partner
-                    </h4>
+                    </span>
                   </div>
                 </div>
               </div>
@@ -139,9 +139,9 @@ const Hero1 = () => {
                       Certified Product Recognition
                     </span>
 
-                    <h4 className='font-bold text-gray-900 text-lg'>
+                    <span className='font-bold text-gray-900 text-lg'>
                       GeoTech Ecosystem
-                    </h4>
+                    </span>
                   </div>
                 </div>
               </div>
@@ -164,9 +164,9 @@ const Hero1 = () => {
                       ISO 14001 : 2015
                     </span>
 
-                    <h4 className='font-bold text-gray-900 text-lg'>
+                    <span className='font-bold text-gray-900 text-lg'>
                       Environmental Certified
-                    </h4>
+                    </span>
                   </div>
                 </div>
               </div>

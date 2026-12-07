@@ -9,21 +9,19 @@ import Footer from '@/components/Footer/Footer'
 
 const PolymerTypeRainwaterHarvestingSystem = () => {
   const data = {
-    title:
-      'Polymer Type Rainwater Harvesting System | Durable & Sustainable Water Solution',
+    title: 'Polymer Type Rainwater Harvesting System | GeoTech Ecosystem',
     desc: 'Discover polymer type rainwater harvesting systems designed for efficient water collection, durable storage, and sustainable water management. Explore lightweight, corrosion-resistant, and eco-friendly polymer-based rainwater harvesting solutions for residential, commercial, and industrial use.',
     keyword:
       'polymer type rainwater harvesting system, polymer based rainwater harvesting system, polymer rainwater harvesting, rainwater harvesting system, polymer water storage tank, sustainable water management, rainwater conservation system, modular rainwater harvesting system, rooftop rainwater harvesting, eco-friendly water solution, HDPE rainwater harvesting system, underground rainwater storage, commercial rainwater harvesting, industrial rainwater harvesting, residential rainwater harvesting, water saving technology, groundwater recharge system, polymer rainwater harvesting service provider, rainwater harvesting system in Delhi',
     canonical:
       'https://www.inrainwaterharvesting.com/polymer-type-rainwater-harvesting-system',
-    ogTitle:
-      'Polymer Type Rainwater Harvesting System | Durable & Sustainable Water Solution',
+    ogTitle: 'Polymer Type Rainwater Harvesting System | GeoTech Ecosystem',
     ogDescription:
       'Discover polymer type rainwater harvesting systems designed for efficient water collection, durable storage, and sustainable water management. Explore lightweight, corrosion-resistant, and eco-friendly polymer-based rainwater harvesting solutions for residential, commercial, and industrial use.',
     ogUrl:
       'https://www.inrainwaterharvesting.com/polymer-type-rainwater-harvesting-system',
     twittertitle:
-      'Polymer Type Rainwater Harvesting System | Durable & Sustainable Water Solution',
+      'Polymer Type Rainwater Harvesting System | GeoTech Ecosystem',
     twitterdescription:
       'Discover polymer type rainwater harvesting systems designed for efficient water collection, durable storage, and sustainable water management. Explore lightweight, corrosion-resistant, and eco-friendly polymer-based rainwater harvesting solutions for residential, commercial, and industrial use.'
   }

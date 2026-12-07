@@ -28,7 +28,7 @@ const DynamicSchema = ({ city, slug, heading, subheading, page }) => {
       '@type': 'PostalAddress',
       addressLocality: city.city,
       postalCode: city.postal_code,
-      addressRegion: 'IN'
+      addressCountry: 'IN'
     },
 
     areaServed: {

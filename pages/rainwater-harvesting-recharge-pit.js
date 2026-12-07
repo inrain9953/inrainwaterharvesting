@@ -8,21 +8,18 @@ import StaticSchema from '@/components/Schema/StaticSchema'
 
 const RainwaterHarvestingRechargePit = () => {
   const data = {
-    title:
-      'Rainwater Harvesting Recharge Pit | An Effective Solution for Groundwater Recharge',
+    title: 'Rainwater Harvesting Recharge Pit | GeoTech',
     desc: 'Rainwater Harvesting Recharge Pit is an effective solution for collecting and filtering rainwater and directing it into the ground to support groundwater recharge and reduce surface runoff.',
     keyword:
       'rainwater harvesting recharge pit, recharge pit, rainwater recharge pit, recharge pit system, rainwater harvesting system, groundwater recharge, groundwater recharge pit, rainwater recharge system, rooftop rainwater harvesting, rainwater filtration system, rainwater harvesting solutions, water conservation, rainwater harvesting India',
     canonical:
       'https://www.inrainwaterharvesting.com/rainwater-harvesting-recharge-pit',
-    ogTitle:
-      'Rainwater Harvesting Recharge Pit | An Effective Solution for Groundwater Recharge',
+    ogTitle: 'Rainwater Harvesting Recharge Pit | GeoTech',
     ogDescription:
       'Rainwater Harvesting Recharge Pit is an effective solution for collecting and filtering rainwater and directing it into the ground to support groundwater recharge and reduce surface runoff.',
     ogUrl:
       'https://www.inrainwaterharvesting.com/rainwater-harvesting-recharge-pit',
-    twittertitle:
-      'Rainwater Harvesting Recharge Pit | An Effective Solution for Groundwater Recharge',
+    twittertitle: 'Rainwater Harvesting Recharge Pit | GeoTech',
     twitterdescription:
       'Rainwater Harvesting Recharge Pit is an effective solution for collecting and filtering rainwater and directing it into the ground to support groundwater recharge and reduce surface runoff.'
   }

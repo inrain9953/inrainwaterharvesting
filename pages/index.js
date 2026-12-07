@@ -1,33 +1,30 @@
-import Certification from "@/components/Certification/Certification";
-import Footer from "@/components/Footer/Footer";
-import Hero1 from "@/components/Hero/Hero1";
-import Hero2 from "@/components/Hero/Hero2";
-import Hero3 from "@/components/Hero/Hero3";
-import Hero4 from "@/components/Hero/Hero4";
-import Hero5 from "@/components/Hero/Hero5";
-import Hero6 from "@/components/Hero/Hero6";
-import Navbar from "@/components/Navbar/Navbar";
-import StaticMetatag from "@/components/Schema/StaticMetatag";
-import LocalSchema from "@/components/Schema/StaticSchema";
+import Certification from '@/components/Certification/Certification'
+import Footer from '@/components/Footer/Footer'
+import Hero1 from '@/components/Hero/Hero1'
+import Hero2 from '@/components/Hero/Hero2'
+import Hero3 from '@/components/Hero/Hero3'
+import Hero4 from '@/components/Hero/Hero4'
+import Hero5 from '@/components/Hero/Hero5'
+import Hero6 from '@/components/Hero/Hero6'
+import Navbar from '@/components/Navbar/Navbar'
+import StaticMetatag from '@/components/Schema/StaticMetatag'
+import LocalSchema from '@/components/Schema/StaticSchema'
 
-export default function Home() {
+export default function Home () {
   const data = {
-    title:
-      "Rainwater Harvesting System in Delhi | GeoTech Ecosystem",
-    desc: "Find a Rainwater Harvesting System in Delhi. We are the best Modular Rainwater Harvesting System Service Provider in Delhi. Get & Install a Rainwater Harvesting System at the best price. ",
+    title: 'Rainwater Harvesting System in Delhi | GeoTech Ecosystem',
+    desc: 'Find a Rainwater Harvesting System in Delhi. We are the best Modular Rainwater Harvesting System Service Provider in Delhi. ',
     keyword:
-      "Rooftop Rainwater Harvesting System in Delhi, Modular Rainwater Harvesting in Delhi, Rainwater Harvesting Tank in Delhi, Polymer Type Rainwater Harvesting System in Delhi, Storm water Management in Delhi",
-    canonical: "https://www.inrainwaterharvesting.com/",
-    ogTitle:
-      "Rainwater Harvesting System in Delhi | GeoTech Ecosystem",
+      'Rooftop Rainwater Harvesting System in Delhi, Modular Rainwater Harvesting in Delhi, Rainwater Harvesting Tank in Delhi, Polymer Type Rainwater Harvesting System in Delhi, Storm water Management in Delhi',
+    canonical: 'https://www.inrainwaterharvesting.com/',
+    ogTitle: 'Rainwater Harvesting System in Delhi | GeoTech Ecosystem',
     ogDescription:
-      "Find a Rainwater Harvesting System in Delhi. We are the best Modular Rainwater Harvesting System Service Provider in Delhi. Get & Install a Rainwater Harvesting System at the best price.",
-    ogUrl: "https://www.inrainwaterharvesting.com/",
-    twittertitle:
-      "Rainwater Harvesting System in Delhi | GeoTech Ecosystem",
+      'Find a Rainwater Harvesting System in Delhi. We are the best Modular Rainwater Harvesting System Service Provider in Delhi.',
+    ogUrl: 'https://www.inrainwaterharvesting.com/',
+    twittertitle: 'Rainwater Harvesting System in Delhi | GeoTech Ecosystem',
     twitterdescription:
-      "Find a Rainwater Harvesting System in Delhi. We are the best Modular Rainwater Harvesting System Service Provider in Delhi. Get & Install a Rainwater Harvesting System at the best price.",
-  };
+      'Find a Rainwater Harvesting System in Delhi. We are the best Modular Rainwater Harvesting System Service Provider in Delhi.'
+  }
   return (
     <>
       <StaticMetatag data={data} />
@@ -44,5 +41,5 @@ export default function Home() {
       </main>
       <Footer />
     </>
-  );
+  )
 }

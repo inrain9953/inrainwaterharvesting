@@ -9,21 +9,19 @@ import Footer from '@/components/Footer/Footer'
 
 const RWHForFloodMitigation = () => {
   const data = {
-    title:
-      'Rainwater Harvesting for Flood Mitigation | Sustainable Flood Control Solutions',
+    title: 'Rainwater Harvesting for Flood Mitigation | GeoTech Ecosystem',
     desc: 'Explore rainwater harvesting for flood mitigation to reduce stormwater runoff, prevent urban flooding, support groundwater recharge, and promote sustainable water management with advanced rainwater harvesting solutions.',
     keyword:
       'rainwater harvesting for flood mitigation, flood mitigation rainwater harvesting, stormwater management system, rainwater harvesting system, urban flood control solutions, sustainable flood management, stormwater runoff reduction, groundwater recharge system, permeable pavement solutions, rainwater collection system, flood prevention system, eco-friendly water conservation, urban stormwater management, sustainable water management, rainwater harvesting company, water conservation solutions, green infrastructure for flood mitigation, rainwater harvesting for industries',
     canonical:
       'https://www.inrainwaterharvesting.com/rainwater-harvesting-for-flood-mitigation',
-    ogTitle:
-      'Rainwater Harvesting for Flood Mitigation | Sustainable Flood Control Solutions',
+    ogTitle: 'Rainwater Harvesting for Flood Mitigation | GeoTech Ecosystem',
     ogDescription:
       'Explore rainwater harvesting for flood mitigation to reduce stormwater runoff, prevent urban flooding, support groundwater recharge, and promote sustainable water management with advanced rainwater harvesting solutions.',
     ogUrl:
       'https://www.inrainwaterharvesting.com/rainwater-harvesting-for-flood-mitigation',
     twittertitle:
-      'Rainwater Harvesting for Flood Mitigation | Sustainable Flood Control Solutions',
+      'Rainwater Harvesting for Flood Mitigation | GeoTech Ecosystem',
     twitterdescription:
       'Explore rainwater harvesting for flood mitigation to reduce stormwater runoff, prevent urban flooding, support groundwater recharge, and promote sustainable water management with advanced rainwater harvesting solutions.'
   }

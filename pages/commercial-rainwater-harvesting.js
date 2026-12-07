@@ -9,20 +9,20 @@ import StaticSchema from '@/components/Schema/StaticSchema'
 const CommercialRainwaterHarvesting = () => {
   const data = {
     title:
-      'Commercial Rainwater Harvesting | Sustainable Water Conservation Solution',
+      'Commercial Rainwater Harvesting | GeoTech Ecosystem',
     desc: 'Commercial Rainwater Harvesting systems help commercial buildings collect, filter, store, reuse, and recharge rainwater, reducing water dependency and supporting efficient and sustainable water management.',
     keyword:
       'commercial rainwater harvesting, commercial rainwater harvesting system, rainwater harvesting for commercial buildings, commercial rainwater harvesting solutions, rainwater harvesting system, rooftop rainwater harvesting, rainwater collection system, rainwater filtration system, groundwater recharge system, modular rainwater harvesting, commercial water management, water conservation, rainwater harvesting India',
     canonical:
       'https://www.inrainwaterharvesting.com/commercial-rainwater-harvesting',
     ogTitle:
-      'Commercial Rainwater Harvesting | Sustainable Water Conservation Solution',
+      'Commercial Rainwater Harvesting | GeoTech Ecosystem',
     ogDescription:
       'Commercial Rainwater Harvesting systems help commercial buildings collect, filter, store, reuse, and recharge rainwater, reducing water dependency and supporting efficient and sustainable water management.',
     ogUrl:
       'https://www.inrainwaterharvesting.com/commercial-rainwater-harvesting',
     twittertitle:
-      'Commercial Rainwater Harvesting | Sustainable Water Conservation Solution',
+      'Commercial Rainwater Harvesting | GeoTech Ecosystem',
     twitterdescription:
       'Commercial Rainwater Harvesting systems help commercial buildings collect, filter, store, reuse, and recharge rainwater, reducing water dependency and supporting efficient and sustainable water management.'
   }

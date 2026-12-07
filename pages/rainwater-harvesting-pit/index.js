@@ -9,19 +9,16 @@ import Link from 'next/link'
 
 const Rainwater_Harvesting_Pit = () => {
   const data = {
-    title:
-      'Rainwater Harvesting Pit | Groundwater Recharge & Water Conservation',
+    title: 'Rainwater Harvesting Pit | GeoTech Ecosystem',
     desc: 'Discover rainwater harvesting pits for efficient groundwater recharge and water conservation. Learn how recharge pits reduce flooding, improve groundwater levels, and support sustainable water management for residential, commercial, and industrial use.',
     keyword:
       'rainwater harvesting pit, rainwater recharge pit, groundwater recharge pit, rainwater harvesting system, water conservation system, recharge pit system, groundwater replenishment, rooftop rainwater harvesting pit, sustainable water management, rainwater filtration pit, urban water conservation, recharge well system, eco-friendly water solution, stormwater management, underground water recharge, water saving system, rainwater collection pit, groundwater restoration',
     canonical: 'https://www.inrainwaterharvesting.com/rainwater-harvesting-pit',
-    ogTitle:
-      'Rainwater Harvesting Pit | Groundwater Recharge & Water Conservation',
+    ogTitle: 'Rainwater Harvesting Pit | GeoTech Ecosystem',
     ogDescription:
       'Discover rainwater harvesting pits for efficient groundwater recharge and water conservation. Learn how recharge pits reduce flooding, improve groundwater levels, and support sustainable water management for residential, commercial, and industrial use.',
     ogUrl: 'https://www.inrainwaterharvesting.com/rainwater-harvesting-pit',
-    twittertitle:
-      'Rainwater Harvesting Pit | Groundwater Recharge & Water Conservation',
+    twittertitle: 'Rainwater Harvesting Pit | GeoTech Ecosystem',
     twitterdescription:
       'Discover rainwater harvesting pits for efficient groundwater recharge and water conservation. Learn how recharge pits reduce flooding, improve groundwater levels, and support sustainable water management for residential, commercial, and industrial use.'
   }

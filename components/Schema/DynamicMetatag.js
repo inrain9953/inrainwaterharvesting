@@ -12,7 +12,7 @@ const DynamicMetatag = ({ data }) => {
       <meta property='og:locale' content='en_IN' />
       <meta name='description' content={data.desc} />
       <meta name='keywords' content={data.keyword} />
-      <meta rel='canonical' href={data.canonical} />
+      <link rel='canonical' href={data.canonical} key='canonical' />
       <meta property='og:title' content={data.ogTitle} />
       <meta property='og:description' content={data.ogDescription} />
       <meta property='og:url' content={data.ogUrl} />
@@ -29,7 +29,7 @@ const DynamicMetatag = ({ data }) => {
         name='google-site-verification'
         content='PbDVyrzTtY0TXIc1bKpuhHLByOKSJEhYPGZ95GZtMyk'
       />
-      <link rel='icon' href='/favicon.ico' />
+      <link rel='icon' href='/favicon.ico' sizes='any' />
       <link
         rel='apple-touch-icon'
         sizes='180x180'

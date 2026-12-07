@@ -26,6 +26,7 @@ const LocalSchema = () => {
           '@type': 'PostalAddress',
           streetAddress: 'Plot No 06, khasra No-431, Chattarpur',
           addressLocality: 'New Delhi',
+          addressRegion: 'Delhi',
           postalCode: '110074',
           addressCountry: 'IN'
         },

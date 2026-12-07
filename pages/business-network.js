@@ -11,19 +11,16 @@ import LocationCityIcon from '@mui/icons-material/LocationCity'
 
 const Business_Network = () => {
   const data = {
-    title:
-      'Business Network | PAN India Rainwater Harvesting Solutions by GeoTech Ecosystem',
+    title: 'Business Network | GeoTech Ecosystem',
     desc: 'Explore GeoTech Ecosystem’s PAN India business network delivering rainwater harvesting, groundwater recharge, modular storage tanks, and sustainable water conservation solutions with 1000+ completed projects across residential, commercial, industrial, and government sectors.',
     keyword:
       'PAN India rainwater harvesting, rainwater harvesting company India, rainwater harvesting projects India, modular storage tank supplier, groundwater recharge system India, water management company',
     canonical: 'https://www.inrainwaterharvesting.com/business-network',
-    ogTitle:
-      'Business Network | PAN India Rainwater Harvesting Solutions by GeoTech Ecosystem',
+    ogTitle: 'Business Network | GeoTech Ecosystem',
     ogDescription:
       'Explore GeoTech Ecosystem’s PAN India business network delivering rainwater harvesting, groundwater recharge, modular storage tanks, and sustainable water conservation solutions with 1000+ completed projects across residential, commercial, industrial, and government sectors.',
     ogUrl: 'https://www.inrainwaterharvesting.com/business-network',
-    twittertitle:
-      'Business Network | PAN India Rainwater Harvesting Solutions by GeoTech Ecosystem',
+    twittertitle: 'Business Network | GeoTech Ecosystem',
     twitterdescription:
       'Explore GeoTech Ecosystem’s PAN India business network delivering rainwater harvesting, groundwater recharge, modular storage tanks, and sustainable water conservation solutions with 1000+ completed projects across residential, commercial, industrial, and government sectors.'
   }
@@ -75,12 +72,12 @@ const Business_Network = () => {
 
                 <div className='space-y-3 text-gray-700 leading-7 text-justify'>
                   <p>
-                    At GeoTech Ecosystem, we have established a
-                    strong business network across PAN India, delivering
-                    innovative and sustainable rainwater harvesting and
-                    groundwater recharge solutions for residential, commercial,
-                    industrial, and government projects. With years of expertise
-                    and a commitment to water conservation, we have successfully
+                    At GeoTech Ecosystem, we have established a strong business
+                    network across PAN India, delivering innovative and
+                    sustainable rainwater harvesting and groundwater recharge
+                    solutions for residential, commercial, industrial, and
+                    government projects. With years of expertise and a
+                    commitment to water conservation, we have successfully
                     executed projects in multiple cities and states, helping
                     organizations manage water resources efficiently.
                   </p>

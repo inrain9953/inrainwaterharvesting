@@ -9,21 +9,18 @@ import Footer from '@/components/Footer/Footer'
 
 const NewGenerationOfRainwaterHarvesting = () => {
   const data = {
-    title:
-      'New Generation of Rainwater Harvesting | Smart & Sustainable Water Solutions',
+    title: 'New Generation of Rainwater Harvesting | GeoTech Ecosystem',
     desc: 'Discover the new generation of rainwater harvesting systems with smart, sustainable, and efficient water conservation solutions. Reduce water bills, support groundwater recharge, and adopt eco-friendly rainwater harvesting for homes, businesses, and communities.',
     keyword:
       'new generation of rainwater harvesting, advanced rainwater harvesting system, smart rainwater harvesting, sustainable water management, rainwater harvesting system supplier',
     canonical:
       'https://www.inrainwaterharvesting.com/new-generation-of-rainwater-harvesting',
-    ogTitle:
-      'New Generation of Rainwater Harvesting | Smart & Sustainable Water Solutions',
+    ogTitle: 'New Generation of Rainwater Harvesting | GeoTech Ecosystem',
     ogDescription:
       'Discover the new generation of rainwater harvesting systems with smart, sustainable, and efficient water conservation solutions. Reduce water bills, support groundwater recharge, and adopt eco-friendly rainwater harvesting for homes, businesses, and communities.',
     ogUrl:
       'https://www.inrainwaterharvesting.com/new-generation-of-rainwater-harvesting',
-    twittertitle:
-      'New Generation of Rainwater Harvesting | Smart & Sustainable Water Solutions',
+    twittertitle: 'New Generation of Rainwater Harvesting | GeoTech Ecosystem',
     twitterdescription:
       'Discover the new generation of rainwater harvesting systems with smart, sustainable, and efficient water conservation solutions. Reduce water bills, support groundwater recharge, and adopt eco-friendly rainwater harvesting for homes, businesses, and communities.'
   }

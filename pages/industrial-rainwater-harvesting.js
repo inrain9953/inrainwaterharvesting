@@ -8,21 +8,18 @@ import StaticSchema from '@/components/Schema/StaticSchema'
 
 const IndustrialRainwaterHarvesting = () => {
   const data = {
-    title:
-      'Industrial Rainwater Harvesting | Sustainable Water Conservation Solution',
+    title: 'Industrial Rainwater Harvesting | GeoTech',
     desc: 'Industrial Rainwater Harvesting systems help factories and industrial facilities collect, filter, store, reuse, and recharge rainwater while reducing water dependency and supporting sustainable water management.',
     keyword:
       'industrial rainwater harvesting, industrial rainwater harvesting system, rainwater harvesting for industries, industrial water management, rainwater harvesting system, industrial rainwater harvesting solutions, rainwater collection system, rainwater filtration system, groundwater recharge system, modular rainwater harvesting, industrial water conservation, rainwater harvesting India',
     canonical:
       'https://www.inrainwaterharvesting.com/industrial-rainwater-harvesting',
-    ogTitle:
-      'Industrial Rainwater Harvesting | Sustainable Water Conservation Solution',
+    ogTitle: 'Industrial Rainwater Harvesting | GeoTech',
     ogDescription:
       'Industrial Rainwater Harvesting systems help factories and industrial facilities collect, filter, store, reuse, and recharge rainwater while reducing water dependency and supporting sustainable water management.',
     ogUrl:
       'https://www.inrainwaterharvesting.com/industrial-rainwater-harvesting',
-    twittertitle:
-      'Industrial Rainwater Harvesting | Sustainable Water Conservation Solution',
+    twittertitle: 'Industrial Rainwater Harvesting | GeoTech',
     twitterdescription:
       'Industrial Rainwater Harvesting systems help factories and industrial facilities collect, filter, store, reuse, and recharge rainwater while reducing water dependency and supporting sustainable water management.'
   }

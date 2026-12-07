@@ -9,20 +9,17 @@ import Link from 'next/link'
 
 const Rooftop_Rainwater_Harvesting = () => {
   const data = {
-    title:
-      'Rooftop Rainwater Harvesting System | Water Saving & Groundwater Recharge',
+    title: 'Rooftop Rainwater Harvesting System | GeoTech Ecosystem',
     desc: 'Learn about rooftop rainwater harvesting, an efficient water conservation system for collecting, storing, and recharging rainwater. Reduce water bills, conserve resources, and support sustainable water management for homes, offices, and industries.',
     keyword:
       'rooftop rainwater harvesting, rooftop rainwater harvesting system, rainwater harvesting, water conservation system, rooftop water collection, groundwater recharge system, rainwater storage solution, rooftop water harvesting, sustainable water management, urban water conservation, rainwater filtration system, domestic rainwater harvesting, commercial rainwater harvesting, industrial rainwater harvesting, water saving solutions, groundwater replenishment, eco-friendly water conservation, rainwater harvesting benefits',
     canonical:
       'https://www.inrainwaterharvesting.com/rooftop-rainwater-harvesting',
-    ogTitle:
-      'Rooftop Rainwater Harvesting System | Water Saving & Groundwater Recharge',
+    ogTitle: 'Rooftop Rainwater Harvesting System | GeoTech Ecosystem',
     ogDescription:
       'Learn about rooftop rainwater harvesting, an efficient water conservation system for collecting, storing, and recharging rainwater. Reduce water bills, conserve resources, and support sustainable water management for homes, offices, and industries.',
     ogUrl: 'https://www.inrainwaterharvesting.com/rooftop-rainwater-harvesting',
-    twittertitle:
-      'Rooftop Rainwater Harvesting System | Water Saving & Groundwater Recharge',
+    twittertitle: 'Rooftop Rainwater Harvesting System | GeoTech Ecosystem',
     twitterdescription:
       'Learn about rooftop rainwater harvesting, an efficient water conservation system for collecting, storing, and recharging rainwater. Reduce water bills, conserve resources, and support sustainable water management for homes, offices, and industries.'
   }

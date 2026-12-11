@@ -23,21 +23,13 @@ const Quote = ({ toggleContactForm }) => {
             <div>
               <PhoneIcon fontSize='small' />
             </div>
-            <div className='flex items-center gap-2'>
+            <div className='flex items-center'>
               <a
                 onClick={Call}
                 className='text-[12px] font-semibold cursor-pointer hover:text-sky-700'
                 href='tel:+919910220794'
               >
                 +91-9910220794
-              </a>
-              <p>|</p>
-              <a
-                onClick={Call}
-                className='text-[12px] font-semibold cursor-pointer hover:text-sky-700'
-                href='tel:+919953070003'
-              >
-                +91-9953070003
               </a>
             </div>
           </div>

@@ -173,20 +173,19 @@ export default function Footer () {
                 <div className='space-y-1'>
                   <a
                     onClick={Call}
-                    href='tel:+919953070003'
-                    className='flex items-center gap-3 text-sm hover:text-sky-400 transition'
-                  >
-                    <LocalPhoneIcon />
-                    +91-9953070003
-                  </a>
-
-                  <a
-                    onClick={Call}
                     href='tel:+919910220794'
                     className='flex items-center gap-3 text-sm hover:text-sky-400 transition'
                   >
                     <LocalPhoneIcon />
                     +91-9910220794
+                  </a>
+                  <a
+                    onClick={Call}
+                    href='tel:+919953070003'
+                    className='flex items-center gap-3 text-sm hover:text-sky-400 transition'
+                  >
+                    <LocalPhoneIcon />
+                    +91-9953070003
                   </a>
                 </div>
 

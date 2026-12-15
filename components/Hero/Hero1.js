@@ -84,7 +84,7 @@ const Hero1 = () => {
                     />
                   </div>
 
-                  <div>
+                  <div className='flex flex-col'>
                     <span className='text-sm text-gray-500'>
                       ISO 9001 : 2015
                     </span>
@@ -109,7 +109,7 @@ const Hero1 = () => {
                     />
                   </div>
 
-                  <div>
+                  <div className='flex flex-col'>
                     <span className='text-sm text-gray-500'>
                       Solution Provider
                     </span>
@@ -134,7 +134,7 @@ const Hero1 = () => {
                     />
                   </div>
 
-                  <div>
+                  <div className='flex flex-col'>
                     <span className='text-sm text-gray-500'>
                       Certified Product Recognition
                     </span>
@@ -159,7 +159,7 @@ const Hero1 = () => {
                     />
                   </div>
 
-                  <div>
+                  <div className='flex flex-col'>
                     <span className='text-sm text-gray-500'>
                       ISO 14001 : 2015
                     </span>

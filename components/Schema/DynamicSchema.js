@@ -3,17 +3,12 @@ import Script from 'next/script'
 const DynamicSchema = ({ city, slug, heading, subheading, page }) => {
   const schema = {
     '@context': 'https://schema.org',
-    '@type': 'Organization',
+    '@type': 'Product',
 
     name: 'GeoTech Ecosystem',
-    alternateName: 'GeoTech Ecosystem - A Unit of InRain Construction Pvt. Ltd.',
+    image: 'https://www.inrainwaterharvesting.com/logo.png',
     description: `Professional ${heading} in ${city.city}. GeoTech Ecosystem provides ${subheading}, groundwater recharge systems, rainwater filtration, flood mitigation, storm water management and sustainable water conservation solutions in ${city.city}.`,
     url: `https://inrainwaterharvesting.com/${page}/${slug}`,
-    logo: {
-      '@type': 'ImageObject',
-      url: 'https://www.inrainwaterharvesting.com/logo.svg'
-    },
-    image: 'https://www.inrainwaterharvesting.com/logo.png',
 
     contactPoint: [
       {
@@ -29,17 +24,6 @@ const DynamicSchema = ({ city, slug, heading, subheading, page }) => {
       addressLocality: city.city,
       postalCode: city.postal_code,
       addressCountry: 'IN'
-    },
-
-    areaServed: {
-      '@type': 'Country',
-      name: 'India'
-    },
-
-    parentOrganization: {
-      '@type': 'Organization',
-      name: 'InRain Construction Pvt. Ltd.',
-      url: 'https://www.inrainconstruction.com/'
     },
 
     sameAs: [

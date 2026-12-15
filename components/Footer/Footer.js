@@ -54,6 +54,19 @@ export default function Footer () {
     <div>
       <PopUp />
       <Clients />
+      <div>
+        <iframe
+          title='GeoTech Ecosystem - Rainwater Harvesting System & Modular Rainwater Harvesting System in Delhi'
+          width='100%'
+          height='450'
+          frameborder='0'
+          scrolling='no'
+          marginheight='0'
+          marginwidth='0'
+          id='gmap_canvas'
+          src='https://maps.google.com/maps?width=800&amp;height=500&amp;hl=en&amp;q=InRain%20Construction%20Private%20Limited%20-%20Rainwater%20Harvesting%20System%20&amp;%20Modular%20Rainwater%20Harvesting%20System%20in%20Delhi%20New%20Delhi+(InRain%20Construction%20Pvt.%20Ltd.)&amp;t=k&amp;z=15&amp;ie=UTF8&amp;iwloc=B&amp;output=embed'
+        />
+      </div>
       <footer className='bg-green-700 text-white'>
         {/* Main Footer */}
         <div className='max-w-7xl mx-auto px-6 md:px-10 py-7'>

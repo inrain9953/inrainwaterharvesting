@@ -32,25 +32,25 @@ const Hero1 = () => {
 
               <p className='text-gray-600 leading-7 text-justify text-base'>
                 GeoTech Ecosystem is a leading Rainwater Harvesting Company in
-                Delhi specializing in advanced rainwater harvesting solutions.
-                With a strong track record of success, we have executed over{' '}
+                Delhi specializing in advanced rainwater harvesting system
+                solutions. With a strong track record of success, we have
+                executed over{' '}
                 <span className='font-semibold text-sky-700'>
                   4000+ Rainwater Harvesting (RWH) Units
                 </span>{' '}
-                for esteemed clients such as HUL, PepsiCo, Sobha Developers,
-                CPWD, PWD, Smart Cities, and Supreme Court Judges Bungalows,
-                among others. Our commitment to innovation, quality, and
+                for esteemed clients such as TATA, DLF, L&T, Delhi Development
+                Authority, PepsiCo, Radisson Blu, NDMC, Airport Authority of
+                India, among others. Our commitment to innovation, quality, and
                 sustainability has made us a trusted partner in the industry.
               </p>
 
               <p className='text-gray-600 leading-7 text-justify text-base mt-3'>
                 At GeoTech Ecosystem, we offer Modular Rainwater Harvesting
-                Service that help our clients optimize water resources and
-                promote environmental conservation. A Rainwater Harvesting
-                System collects rooftop rainwater, stores it safely, and
-                recharges groundwater, providing a cost-effective, eco-friendly
-                water source for homes, industries, and commercial properties
-                year-round.
+                System that help our clients optimize water resources and
+                promote environmental conservation. This System collects rooftop
+                rainwater, stores it safely, and recharges groundwater,
+                providing a cost-effective, eco-friendly water source for homes,
+                industries, and commercial properties year-round.
               </p>
 
               {/* CTA BUTTONS */}

@@ -18,18 +18,19 @@ const Hero3 = () => {
 
               {/* Heading */}
               <h2 className='text-2xl md:text-4xl font-bold text-gray-900 leading-tight mb-4'>
-                Rooftop Rainwater
-                <span className='text-sky-600'> Harvesting System</span>
+                <span className='text-sky-600'>Rooftop</span> Rainwater
+                Harvesting System
               </h2>
 
               {/* Content */}
               <div className='space-y-3 text-gray-600 text-base md:text-md leading-7 text-justify'>
                 <p>
-                  A Rooftop Rainwater Harvesting in Delhi intended for
-                  filtration, transitory maintenance and ensuing release. It is
-                  utilized in waste channel application. It is developed
-                  utilizing our restrictive plastic infusion shaped boards.We
-                  provide all range of modules as per the requirements.
+                  Our rooftop rainwater harvesting system in delhi is designed
+                  to collect, filter, store, and release rainwater when needed.
+                  It can also be used for drainage applications. The system is
+                  made using our specially designed injection-moulded plastic
+                  panels. We offer different types and sizes of modules to meet
+                  the specific needs of each project.
                 </p>
 
                 <p>

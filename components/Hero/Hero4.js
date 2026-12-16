@@ -96,7 +96,7 @@ const Hero4 = () => {
 
               <p className='text-gray-600 leading-7 text-justify'>
                 We provide high-quality products as our products go through a
-                stringent quality check. Our in-house manufacturing ensures the
+                strict quality check. Our in-house manufacturing ensures the
                 quality of products and our quality assurance system ensures
                 consistent quality.
               </p>

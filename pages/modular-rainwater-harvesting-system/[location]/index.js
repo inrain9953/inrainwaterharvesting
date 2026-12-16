@@ -104,7 +104,7 @@ export default function ModularRainwaterHarvestingSystemLocationPage ({
                             <span className='font-semibold text-slate-900'>
                               Water Conservation:
                             </span>{' '}
-                            {heading} also aids in water conservation. By
+                            This system also aids in water conservation. By
                             capturing Rainwater, it can be used for various
                             non-potable purposes such as irrigation, washing
                             cars, flushing toilets, and cleaning. This reduces
@@ -119,12 +119,12 @@ export default function ModularRainwaterHarvestingSystemLocationPage ({
                             <span className='font-semibold text-slate-900'>
                               Sustainable Water Management:
                             </span>{' '}
-                            Implementing a {heading} Services Provider in{' '}
-                            {city.city} offers numerous benefits. Firstly, it
-                            promotes sustainable water management by reducing
-                            the reliance on groundwater and municipal water
-                            supply. This helps conserve precious water resources
-                            and minimizes the strain on existing water sources.
+                            Implementing this system in {city.city} offers
+                            numerous benefits. Firstly, it promotes sustainable
+                            water management by reducing the reliance on
+                            groundwater and municipal water supply. This helps
+                            conserve precious water resources and minimizes the
+                            strain on existing water sources.
                           </p>
                         </li>
 
@@ -134,13 +134,13 @@ export default function ModularRainwaterHarvestingSystemLocationPage ({
                             <span className='font-semibold text-slate-900'>
                               Cost Savings:
                             </span>{' '}
-                            Another advantage of {heading} in {city.city} is the
-                            potential for cost savings. Household and businesses
-                            can significantly reduce their water bills by
-                            utilizing rainwater for non-drinking purposes.
-                            Moreover, in the long run, the initial investment in
-                            a rainwater harvesting system can be recouped
-                            through these savings.
+                            Another advantage of this system is the potential
+                            for cost savings. Household and businesses can
+                            significantly reduce their water bills by utilizing
+                            rainwater for non-drinking purposes. Moreover, in
+                            the long run, the initial investment in a rainwater
+                            harvesting system can be recouped through these
+                            savings.
                           </p>
                         </li>
                       </ul>
@@ -158,10 +158,10 @@ export default function ModularRainwaterHarvestingSystemLocationPage ({
                         to meet the particular requirements of different
                         applications and structures. These systems have the
                         ability to capture, store, and utilize rainwater
-                        efficiently, modular rainwater harvesting systems
-                        contribute to water conservation, cost savings, and
-                        environmental sustainability. You can join us to learn
-                        more about our offerings.
+                        efficiently, this system contribute to water
+                        conservation, cost savings, and environmental
+                        sustainability. You can join us to learn more about our
+                        offerings.
                       </p>
                     </div>
 
@@ -172,12 +172,12 @@ export default function ModularRainwaterHarvestingSystemLocationPage ({
                       </h2>
 
                       <p className='leading-7 text-slate-100 text-[16px] md:text-md'>
-                        GeoTech Ecosystem is the best {heading} in {city.city},
-                        providing top-quality products and services. With
-                        extensive experience and expertise, we offer customized
-                        solutions, durable tanks, efficient filters, and
-                        reliable pumps. Trust GeoTech Ecosystem for all your
-                        rainwater harvesting needs.
+                        GeoTech Ecosystem is the best {heading} service provider
+                        in {city.city}, providing top-quality products and
+                        services. With extensive experience and expertise, we
+                        offer customized solutions, durable tanks, efficient
+                        filters, and reliable pumps. Trust GeoTech Ecosystem for
+                        all your rainwater harvesting needs.
                       </p>
                     </div>
                   </div>
@@ -212,9 +212,14 @@ export default function ModularRainwaterHarvestingSystemLocationPage ({
                       </h3>
 
                       <p className='text-gray-700 leading-7'>
-                        {subheading} in {city.city} helps conserve water, reduce
-                        groundwater dependency, and support eco-friendly urban
-                        development.
+                        <Link
+                          href={`/rainwater-harvesting-system/${city.slug}`}
+                          className='text-green-600 hover:underline'
+                        >
+                          {subheading} in {city.city}
+                        </Link>{' '}
+                        helps conserve water, reduce groundwater dependency, and
+                        support eco-friendly urban development.
                       </p>
                     </div>
 

@@ -15,7 +15,6 @@ function generateSiteMap () {
     '/about',
     '/products',
     '/contact',
-    '/services',
     '/blogs',
     '/business-network',
     '/rainwater-harvesting-system',

@@ -9,21 +9,18 @@ import Footer from '@/components/Footer/Footer'
 
 const ModularRainwaterHarvestingSystem = () => {
   const data = {
-    title:
-      'Modular Rainwater Harvesting System | GeoTech Ecosystem',
+    title: 'Modular Rainwater Harvesting System | GeoTech Ecosystem',
     desc: 'Discover modular rainwater harvesting systems for efficient water collection, storage, and reuse. Explore scalable, eco-friendly, and cost-effective solutions for residential, commercial, and industrial water conservation.',
     keyword:
       'modular rainwater harvesting system, modular rainwater harvesting, rainwater harvesting system, modular water storage system, rainwater conservation system, sustainable water management, rooftop rainwater harvesting, underground rainwater storage, rainwater filtration system, modular tank system, groundwater recharge system, eco-friendly water solution, commercial rainwater harvesting, industrial rainwater harvesting, residential rainwater harvesting, prefabricated rainwater harvesting system, water saving technology, stormwater management, rainwater harvesting service provider',
     canonical:
       'https://www.inrainwaterharvesting.com/modular-rainwater-harvesting-system',
-    ogTitle:
-      'Modular Rainwater Harvesting System | GeoTech Ecosystem',
+    ogTitle: 'Modular Rainwater Harvesting System | GeoTech Ecosystem',
     ogDescription:
       'Discover modular rainwater harvesting systems for efficient water collection, storage, and reuse. Explore scalable, eco-friendly, and cost-effective solutions for residential, commercial, and industrial water conservation.',
     ogUrl:
       'https://www.inrainwaterharvesting.com/modular-rainwater-harvesting-system',
-    twittertitle:
-      'Modular Rainwater Harvesting System | GeoTech Ecosystem',
+    twittertitle: 'Modular Rainwater Harvesting System | GeoTech Ecosystem',
     twitterdescription:
       'Discover modular rainwater harvesting systems for efficient water collection, storage, and reuse. Explore scalable, eco-friendly, and cost-effective solutions for residential, commercial, and industrial water conservation.'
   }
@@ -52,7 +49,7 @@ const ModularRainwaterHarvestingSystem = () => {
             <div className='absolute inset-0 flex items-center justify-center px-4'>
               <div className='text-center max-w-4xl'>
                 <span className='inline-flex items-center rounded-full bg-white/20 backdrop-blur-md text-white px-5 py-2 text-sm md:text-base font-semibold mb-1 border border-white/30'>
-                  Eco-Friendly
+                  GeoTech Ecosystem
                 </span>
 
                 <h1 className='text-3xl md:text-5xl font-bold text-white leading-tight drop-shadow-lg'>
@@ -69,17 +66,14 @@ const ModularRainwaterHarvestingSystem = () => {
                 {/* LEFT CONTENT */}
                 <div className='space-y-3 text-gray-600 text-base md:text-md leading-7 text-justify'>
                   <p>
-                    Water scarcity is a global issue that demands innovative
-                    solutions to ensure the sustainable management of this
-                    precious resource. In recent years, modular rainwater
-                    harvesting technology has emerged as a groundbreaking
-                    approach to tackle water scarcity and promote efficient
-                    water management practices. This technology combines the
-                    principles of modularity, efficiency, and adaptability to
-                    revolutionize the way we collect, store, and utilize
-                    rainwater. In this article, we will explore the concept of
-                    modular rainwater harvesting technology and its
-                    transformative impact on water management.
+                    Water scarcity is a major problem around the world, and we
+                    need better ways to manage and save water. In recent years,
+                    modular rainwater harvesting system have become a popular
+                    solution to deal with water shortages and use water more
+                    efficiently. These systems use a simple and flexible design
+                    to collect, store, and use rainwater. In this article, we
+                    will explain what this system is and how they help in better
+                    water management.
                   </p>
 
                   <p>
@@ -88,65 +82,63 @@ const ModularRainwaterHarvestingSystem = () => {
                       className='text-green-500 font-semibold hover:text-sky-500'
                       href={'/rainwater-harvesting-system'}
                     >
-                      Rainwater Harvesting System
+                      rainwater harvesting system
                     </Link>{' '}
-                    in Delhi is based on the idea of utilizing pre-fabricated
-                    components that can be easily assembled and adapted to
+                    in India is based on the idea of using pre-fabricated
+                    components that can be easily constructed and modified to
                     various settings and structures.
                   </p>
 
                   <p>
                     These components include rainwater collection surfaces,
                     storage units, filtration systems, and distribution
-                    networks. The modularity of these components allows for
+                    networks. The decoupling of these components allows for
                     flexibility and customization, making the technology
-                    suitable for diverse applications, ranging from residential
-                    homes to commercial complexes, schools, and even entire
+                    suitable for various projects, ranging from residential
+                    homes to commercial places, schools, and even entire
                     communities.
                   </p>
 
                   <p>
-                    At the core of modular rainwater harvesting Sis the
-                    collection of rainwater from rooftops, paved surfaces, or
-                    other catchment areas. Rainwater flows through gutters and
-                    downpipes, which are connected to storage tanks or modular
-                    units specifically designed to efficiently capture and store
-                    the rainwater. These storage units can range from small,
-                    compact tanks to larger, underground cisterns, depending on
-                    the requirements and available space.
+                    At the core of this system, the collection of rainwater from
+                    rooftops, paved surfaces, or other catchment areas.
+                    Rainwater flows through gutters and downpipes, which are
+                    connected to storage tanks or modular units specifically
+                    designed to efficiently capture and store the rainwater.
+                    These storage units can range from small, compact tanks to
+                    larger, underground cisterns, depending on the requirements
+                    and available space.
                   </p>
 
                   <p>
-                    The modular design of rainwater storage units offers
-                    numerous advantages. Firstly, it allows for easy
-                    scalability, enabling the system to be expanded as the need
-                    for water storage grows. Additional storage modules can be
-                    seamlessly integrated into the existing setup, accommodating
-                    increased demand without the need for extensive
-                    modifications. This scalability makes modular rainwater
-                    harvesting technology suitable for both small-scale
-                    residential applications and large-scale commercial or
-                    institutional projects.
+                    The modular design of rainwater storage units offers various
+                    advantages. Firstly, it allows for easy scalability,
+                    enabling the system to be expanded as the need for water
+                    storage grows. Additional storage modules can be easily
+                    integrated into the existing setup, adaptable increased
+                    demand without need for extensive modifications. This
+                    scalability makes modular rainwater harvesting system
+                    suitable for both small-scale residential projects and
+                    large-scale commercial or institutional projects.
                   </p>
                   <p>
                     Efficiency is another key benefit of modular rainwater
-                    harvesting technology. The pre-fabricated components are
+                    harvesting system. The pre-fabricated components are
                     engineered to optimize water flow, minimize losses, and
                     ensure maximum water collection. In addition, advanced
-                    filtration systems are integrated into the technology to
-                    remove debris, sediment, and contaminants from the collected
+                    filtration systems are integrated into the system to remove
+                    debris, sediment, and contaminants from the collected
                     rainwater. These filtration units can range from simple mesh
                     filters to advanced multi-stage filtration systems,
                     depending on the desired water quality for specific uses.
                   </p>
                   <p>
-                    The versatility of modular rainwater harvesting technology
-                    is a significant advantage, as it allows for the
-                    customization of the system to meet specific needs.
-                    Rainwater can be used for a variety of purposes, including
-                    landscape irrigation, toilet flushing, laundry, and even
-                    potable water supply with appropriate treatment. Modular
-                    technology enables the integration of tailored filtration
+                    The adaptability of this system is a significant advantage,
+                    as it allows for the customization of the system to meet
+                    specific needs. Rainwater can be used for a variety of
+                    purposes, including landscape irrigation, toilet flushing,
+                    laundry, and even water supply with appropriate treatment.
+                    This System enables the integration of tailored filtration
                     and purification units, ensuring that the harvested
                     rainwater meets the required quality standards for each
                     specific application.
@@ -161,25 +153,24 @@ const ModularRainwaterHarvestingSystem = () => {
                     Service Provider is also highly adaptable to different
                     environmental conditions and building structures. The
                     components can be easily installed on existing rooftops or
-                    integrated into new construction projects. This adaptability
-                    eliminates the need for major alterations to the building
-                    design, making it a cost-effective solution for retrofitting
-                    rainwater harvesting systems into existing structures.
-                    Additionally, the modular components can be disassembled and
-                    reinstalled if necessary, allowing for flexibility in case
-                    of building renovations or relocation.
+                    integrated into new construction projects. This flexibility
+                    means there is no need to make major changes to the system,
+                    making it a cost-effective way to install rainwater
+                    harvesting systems in existing structures. Additionally, the
+                    modular components can be disassembled and reinstalled if
+                    necessary, allowing for flexibility in case of building
+                    renovations or relocation.
                   </p>
                   <p>
-                    The environmental benefits of modular rainwater harvesting
-                    technology are significant. By capturing and utilizing
-                    rainwater, this technology helps to reduce the strain on
-                    traditional water sources, such as groundwater and municipal
-                    supplies. It also mitigates stormwater runoff, which can
-                    contribute to flooding and water pollution. Furthermore, the
-                    use of harvested rainwater for non-potable purposes reduces
-                    the energy-intensive treatment required for freshwater
-                    sources, leading to a lower carbon footprint and a more
-                    sustainable water supply.
+                    The environmental benefits of this system are significant.
+                    By capturing and utilizing rainwater, this technology helps
+                    to reduce the dependency on traditional water sources, such
+                    as groundwater and municipal supplies. It also reduces
+                    stormwater runoff, which can contribute to flooding and
+                    water pollution. Using collected rainwater for purposes
+                    other than drinking also reduces the need for
+                    energy-consuming water treatment. This helps lower carbon
+                    emissions and provides a more sustainable water supply.
                   </p>
                   <p>
                     From an economic standpoint, modular rainwater harvesting

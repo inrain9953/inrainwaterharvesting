@@ -30,23 +30,17 @@ const Main1 = ({ heading, location, img }) => {
               </h1>
 
               <p className='text-gray-600 leading-7 text-justify text-base'>
-                <bold className='font-semibold'>GeoTech Ecosystem</bold> is a
-                leading{' '}
-                <Link
-                  href={'/'}
-                  className='font-semibold text-sky-700 hover:text-green-600'
-                >
-                  {heading} in {location}
-                </Link>{' '}
-                specializing in advanced rainwater harvesting solutions. With a
-                strong track record of success, we have executed over{' '}
+                <bold className='font-semibold'>GeoTech Ecosystem</bold>{' '}
+                provides {heading} in {location} and offers solutions to meet
+                different water management needs. We have completed over{' '}
                 <span className='font-semibold text-sky-700'>
                   4000+ Rainwater Harvesting (RWH) Units
                 </span>{' '}
-                for esteemed clients such as HUL, PepsiCo, Sobha Developers,
-                CPWD, PWD, Smart Cities, and Supreme Court Judges Bungalows,
-                among others. Our commitment to innovation, quality, and
-                sustainability has made us a trusted partner in the industry.
+                for well-known clients such as TATA, DLF, L&T, Delhi Development
+                Authority, PepsiCo, Radisson Blu, NDMC, Airport Authority of
+                India, among others. Our focus on quality, new ideas, and
+                environmental protection has helped us build trust in the
+                industry.
               </p>
 
               <p className='text-gray-600 leading-7 text-justify text-base mt-3'>
@@ -57,8 +51,8 @@ const Main1 = ({ heading, location, img }) => {
                 >
                   Modular Rainwater Harvesting System
                 </Link>{' '}
-                Service Provider that help our clients optimize water resources
-                and promote environmental conservation.
+                that help our clients optimize water resources and promote
+                environmental conservation.
               </p>
 
               {/* CTA BUTTONS */}

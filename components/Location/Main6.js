@@ -93,36 +93,27 @@ const Main6 = ({ location, slug }) => {
 
             <div className='space-y-4 text-gray-600 text-base md:text-md leading-7 text-justify'>
               <p>
-                At GeoTech Ecosystem, we have successfully executed over 4000+
-                rainwater harvesting units for prestigious clients such as
-                Hindustan Unilever Limited (HUL), PepsiCo, DLF, Lenskart, L&T,
-                TATA Steel, Republic Media, Airport Authority of India, Sobha
-                Developers, Central Public Works Department (CPWD), Public Works
-                Department (PWD), Smart Cities, and the residences of Supreme
-                Court Judges, among others. These projects have enabled us to
-                gain unparalleled expertise in rainwater harvesting, making us a
-                front-runner in the industry. A{' '}
+                At GeoTech Ecosystem, we have completed over 4,000 rainwater
+                harvesting units across India. These projects have helped us
+                gain valuable experience in rainwater harvesting. A{' '}
                 <Link
                   href={`/water-harvesting-system/${slug}`}
                   className='font-semibold text-green-600 hover:text-sky-600'
                 >
                   Water Harvesting System in {location}
                 </Link>{' '}
-                helps collect and store rainwater, conserving resources,
-                reducing dependency on groundwater, and supporting sustainable
-                water management.
+                helps collect and store rainwater, save water resources, reduce
+                dependence on groundwater, and support better water management.
               </p>
 
               <p>
-                Experienced Team: At GeoTech Ecosystem, we take pride in our
-                highly experienced team of professionals. With an average
-                industry experience of over 30 years, our team possesses a deep
-                understanding of sustainable construction methods and rainwater
-                harvesting techniques. From conceptualization to execution, our
-                experts provide comprehensive solutions tailored to each
-                client's unique needs. Their expertise, coupled with our
-                commitment to innovation and excellence, ensures that our
-                clients receive the best possible rainwater harvesting systems.
+                At GeoTech Ecosystem, we have a team of highly experienced
+                engineers with an average industry experience of over 30 years.
+                Our team has good knowledge of sustainable construction and
+                rainwater harvesting methods. From planning to installation, our
+                experts provide solutions based on each client's needs. With
+                their experience and our focus on quality, we aim to provide
+                reliable and effective rainwater harvesting systems.
               </p>
             </div>
 

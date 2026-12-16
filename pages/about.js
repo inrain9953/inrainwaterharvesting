@@ -9,16 +9,16 @@ import Link from 'next/link'
 
 const About = () => {
   const data = {
-    title: 'About Us | GeoTech Ecosystem',
+    title: 'About Us | Modular Rainwater Harvesting | GeoTech Ecosystem',
     desc: 'Looking for a reliable Rainwater Harvesting System in India? GeoTech Ecosystem provide efficient solutions for sustainable water management and get Rooftop Rainwater Harvesting System in India',
     keyword:
       'About Us, Rainwater Harvesting System in India, Modular Rainwater Harvesting System Service Provider, Rainwater Harvesting System in Delhi, Polymer Type Rainwater Harvesting System in Delhi, Storm water Management in Delhi',
     canonical: 'https://www.inrainwaterharvesting.com/about',
-    ogTitle: 'About Us | GeoTech Ecosystem',
+    ogTitle: 'About Us | Modular Rainwater Harvesting | GeoTech Ecosystem',
     ogDescription:
       'Looking for a reliable Rainwater Harvesting System in India? GeoTech Ecosystem provide efficient solutions for sustainable water management and get Rooftop Rainwater Harvesting System in India',
     ogUrl: 'https://www.inrainwaterharvesting.com/about',
-    twittertitle: 'About Us | GeoTech Ecosystem',
+    twittertitle: 'About Us | Modular Rainwater Harvesting | GeoTech Ecosystem',
     twitterdescription:
       'Looking for a reliable Rainwater Harvesting System in India? GeoTech Ecosystem provide efficient solutions for sustainable water management and get Rooftop Rainwater Harvesting System in India'
   }

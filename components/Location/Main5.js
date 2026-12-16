@@ -17,12 +17,11 @@ const Main5 = () => {
           </h3>
 
           <p className='text-gray-600 text-base md:text-md   leading-7'>
-            GeoTech Ecosystem is a renowned provider of cutting-edge water
-            conservation s that aim to address the global water scarcity crisis.
-            With a commitment to environmental sustainability and economic
-            efficiency, GeoTech Ecosystem offers a range of innovative solutions
-            to help individuals, communities, and businesses optimize their
-            water usage and contribute to a more sustainable future.
+            GeoTech Ecosystem provides water conservation solutions to help
+            address water shortages. We focus on protecting the environment
+            while keeping costs affordable. Our solutions help individuals,
+            communities, and businesses use water wisely and reduce water
+            wastage, contributing to a more sustainable future.
           </p>
         </div>
 

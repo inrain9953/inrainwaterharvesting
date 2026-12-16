@@ -1,4 +1,3 @@
-import Head from 'next/head'
 import { CityData } from '@/components/constant'
 import Main1 from '@/components/Location/Main1'
 import Main2 from '@/components/Location/Main2'
@@ -17,29 +16,16 @@ export default function RainwaterHarvestingPage ({ city, slug }) {
   const subheading = 'Modular Rainwater Harvesting Solution'
   const page = 'rainwater-harvesting-system'
   const data = {
-    title:
-      `${heading} in ${city.city}` +
-      ' ' +
-      '|' +
-      ' ' +
-      'GeoTech Ecosystem',
+    title: `${heading} in ${city.city}` + ' ' + '|' + ' ' + 'GeoTech Ecosystem',
     desc: `Get the best ${heading} in ${city.city}. We have high-quality ${heading} for your requirement. Our ${heading} Service Provider in ${city.city} will help you & easy to install. Contact now`,
     keyword: `${heading} in ${city.city}, ${subheading} in ${city.city}, Rainwater Harvesting Tank in ${city.city}, Polymer Type Rainwater Harvesting System in ${city.city}, Storm water Management in ${city.city}`,
     canonical: `https://www.inrainwaterharvesting.com/${page}/${slug}`,
     ogTitle:
-      `${heading} in ${city.city}` +
-      ' ' +
-      '|' +
-      ' ' +
-      'GeoTech Ecosystem',
+      `${heading} in ${city.city}` + ' ' + '|' + ' ' + 'GeoTech Ecosystem',
     ogDescription: `Get the best ${heading} in ${city.city}. We have high-quilt ${heading} for your need & requirement. Our ${heading} Service Provider in ${city.city} will help you & easy to install. Contact now`,
     ogUrl: `https://www.inrainwaterharvesting.com/${page}/${slug}`,
     twittertitle:
-      `${heading} in ${city.city}` +
-      ' ' +
-      '|' +
-      ' ' +
-      'GeoTech Ecosystem',
+      `${heading} in ${city.city}` + ' ' + '|' + ' ' + 'GeoTech Ecosystem',
     twitterdescription: `Get the best ${heading} in ${city.city}. We have high-quilt ${heading} for your need & requirement. Our ${heading} Service Provider in ${city.city} will help you & easy to install. Contact now`
   }
   return (
@@ -63,7 +49,7 @@ export default function RainwaterHarvestingPage ({ city, slug }) {
         />
         <Main2 location={city.city} slug={slug} />
         <Main3 location={city.city} slug={slug} />
-        <Main4 />
+        <Main4 location={city.city} slug={slug} />
         <Main5 />
         <Main6 location={city.city} slug={slug} />
         <Certification />

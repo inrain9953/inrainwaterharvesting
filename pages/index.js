@@ -13,17 +13,17 @@ import LocalSchema from '@/components/Schema/StaticSchema'
 export default function Home () {
   const data = {
     title: 'Rainwater Harvesting System in Delhi | GeoTech Ecosystem',
-    desc: 'Find a Rainwater Harvesting System in Delhi. We are the best Modular Rainwater Harvesting System Service Provider in Delhi. ',
+    desc: 'Find the best Rainwater Harvesting System in Delhi. We are the best Modular Rainwater Harvesting System Service Provider in Delhi. ',
     keyword:
       'Rooftop Rainwater Harvesting System in Delhi, Modular Rainwater Harvesting in Delhi, Rainwater Harvesting Tank in Delhi, Polymer Type Rainwater Harvesting System in Delhi, Storm water Management in Delhi',
     canonical: 'https://www.inrainwaterharvesting.com/',
     ogTitle: 'Rainwater Harvesting System in Delhi | GeoTech Ecosystem',
     ogDescription:
-      'Find a Rainwater Harvesting System in Delhi. We are the best Modular Rainwater Harvesting System Service Provider in Delhi.',
+      'Find the best Rainwater Harvesting System in Delhi. We are the best Modular Rainwater Harvesting System Service Provider in Delhi.',
     ogUrl: 'https://www.inrainwaterharvesting.com/',
     twittertitle: 'Rainwater Harvesting System in Delhi | GeoTech Ecosystem',
     twitterdescription:
-      'Find a Rainwater Harvesting System in Delhi. We are the best Modular Rainwater Harvesting System Service Provider in Delhi.'
+      'Find the best Rainwater Harvesting System in Delhi. We are the best Modular Rainwater Harvesting System Service Provider in Delhi.'
   }
   return (
     <>

@@ -25,33 +25,32 @@ const Main3 = ({ location, slug }) => {
               {/* Content */}
               <div className='space-y-3 text-gray-600 text-base md:text-md leading-7 text-justify'>
                 <p>
-                  A{' '}
+                  Our{' '}
                   <Link
                     href={`/rooftop-rainwater-harvesting/${slug}`}
                     className='font-semibold text-green-600 hover:text-sky-600'
                   >
                     Rooftop Rainwater Harvesting System in {location}
                   </Link>{' '}
-                  intended for filtration, transitory maintenance and ensuing
-                  release. It is utilized in waste channel application. It is
-                  developed utilizing our restrictive plastic infusion shaped
-                  boards. We provide all range of modules as per the
-                  requirements.
+                  is designed to filter, temporarily store, and release
+                  rainwater when needed. It can also be used in drainage
+                  systems. The system is made using our specially designed
+                  injection-moulded plastic panels. We offer different types and
+                  sizes of modules to meet the requirements of each project.
                 </p>
 
                 <p>
-                  We take pride in our position as a leading{' '}
+                  We are proud to provide reliable{' '}
                   <Link
                     href={`/rooftop-rainwater-harvesting`}
                     className='text-sky-600 font-semibold hover:underline'
                   >
                     Rooftop Rainwater Harvesting System
                   </Link>{' '}
-                  Service Provider in the industry, offering superior solutions
-                  customized to meet individual needs. If you are searching for
-                  the optimal rainwater harvesting system in {location}, feel
-                  free to contact us to explore customized offers that match
-                  your requirements.
+                  to meet different customer needs. If you are looking for an
+                  optimal rainwater harvesting system in {location}, feel free
+                  to contact us. We will help you find a suitable solution based
+                  on your requirements.
                 </p>
               </div>
 

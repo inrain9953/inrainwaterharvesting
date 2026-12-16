@@ -17,8 +17,8 @@ const Main2 = ({ location, slug }) => {
 
               <div className='space-y-3 text-gray-600 leading-7 text-base md:text-md'>
                 <p>
-                  At <span className='font-semibold'>GeoTech</span>, We are
-                  Engaged In Making
+                  At <span className='font-semibold'>GeoTech</span>, we
+                  manufacture
                   <Link
                     href={`/rainwater-harvesting-pit/${slug}`}
                     className='font-semibold text-green-600 hover:text-sky-600'
@@ -26,12 +26,12 @@ const Main2 = ({ location, slug }) => {
                     {' '}
                     Rainwater Harvesting (RWH) Pits in {location}
                   </Link>{' '}
-                  Based on the technology adopted from Germany. It is indeed
-                  entirely different from conventional rain water system.
-                  GeoTech Ecosystem is Fully equipped with In house Make and
-                  Manufacturing process, ensuring its best in class – quality.
-                  We share our contribution to Nation being proud partner of
-                  “Make in India Movement”
+                  using technology adopted from Germany. Our system is different
+                  from traditional rainwater harvesting methods. We have our own
+                  in-house manufacturing facilities, which help us maintain good
+                  quality at every stage. We are also proud to support the{' '}
+                  <bold className='font-semibold'>Make in India</bold>{' '}
+                  initiative through our contribution to the country.
                 </p>
               </div>
 

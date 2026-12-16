@@ -9,20 +9,17 @@ import Certification from '@/components/Certification/Certification'
 
 const Rainwater_Harvesting_System = () => {
   const data = {
-    title:
-      'Rainwater Harvesting System | Water Conservation & Storage Solution',
+    title: 'Rainwater Harvesting System | GeoTech Ecosystem',
     desc: 'Discover the benefits of a rainwater harvesting system for collecting, storing, and conserving rainwater. Learn how advanced filtration, storage, and groundwater recharge solutions help reduce water scarcity and promote sustainable water management.',
     keyword:
       'rainwater harvesting system, rainwater harvesting, water conservation system, rainwater collection system, rooftop rainwater harvesting, groundwater recharge system, rainwater storage tank, sustainable water management, rainwater filtration system, water saving solutions, eco-friendly water system, domestic rainwater harvesting, commercial rainwater harvesting, industrial rainwater harvesting, water scarcity solution, rainwater harvesting benefits, groundwater replenishment, water management system',
     canonical:
       'https://www.inrainwaterharvesting.com/rainwater-harvesting-system',
-    ogTitle:
-      'Rainwater Harvesting System | Water Conservation & Storage Solution',
+    ogTitle: 'Rainwater Harvesting System | GeoTech Ecosystem',
     ogDescription:
       'Discover the benefits of a rainwater harvesting system for collecting, storing, and conserving rainwater. Learn how advanced filtration, storage, and groundwater recharge solutions help reduce water scarcity and promote sustainable water management.',
     ogUrl: 'https://www.inrainwaterharvesting.com/rainwater-harvesting-system',
-    twittertitle:
-      'Rainwater Harvesting System | Water Conservation & Storage Solution',
+    twittertitle: 'Rainwater Harvesting System | GeoTech Ecosystem',
     twitterdescription:
       'Discover the benefits of a rainwater harvesting system for collecting, storing, and conserving rainwater. Learn how advanced filtration, storage, and groundwater recharge solutions help reduce water scarcity and promote sustainable water management.'
   }

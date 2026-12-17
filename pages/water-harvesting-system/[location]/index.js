@@ -79,52 +79,47 @@ export default function WaterHarvestingSystemLocationPage ({ city, slug }) {
                         <bold className='font-semibold'>
                           {heading} in {city.city}
                         </bold>{' '}
-                        is a sustainable method of collecting, storing, and
-                        managing water from natural sources such as rainfall and
-                        surface runoff. It plays a crucial role in addressing
-                        water scarcity, especially in urban and semi-urban areas
-                        where the demand for water is continuously increasing.
-                        By capturing and reusing water, these systems help
-                        conserve valuable resources and reduce dependence on
-                        external water supplies.
+                        is a simple way to collect, store, and use water from
+                        sources like rainfall and surface runoff. It helps deal
+                        with water shortages, especially in cities and nearby
+                        areas where water demand is increasing. By collecting
+                        and reusing rainwater, these systems help save water and
+                        reduce the need for water from outside sources.
                       </p>
                       <p className='text-gray-700 text-[15px] md:text-md leading-7 text-justify'>
-                        The most common type of CC is rainwater harvesting,
-                        where water is collected from rooftops, open areas, or
-                        paved surfaces. The system typically consists of a
-                        catchment area, gutters or pipelines, filtration units,
-                        storage tanks, and distribution mechanisms. The
-                        collected water passes through filters that remove dust,
-                        leaves, and other impurities before being stored for
-                        later use.
+                        The most common type of {heading} in {city.city} is
+                        rainwater harvesting. In this method, rainwater is
+                        collected from rooftops, open spaces, and paved areas.
+                        The system usually includes a collection area, gutters
+                        or pipes, filters, storage tanks, and a water supply
+                        system. Before storing the water, it passes through
+                        filters that remove dust, leaves, and other dirt. The
+                        stored water can then be used whenever needed.
                       </p>
                       <p className='text-gray-700 text-[15px] md:text-md leading-7 text-justify'>
-                        Modern water harvesting systems are designed with
-                        advanced technologies to improve efficiency and water
-                        quality. Features such as first-flush devices,
-                        multi-layer filtration, and automated monitoring systems
-                        ensure that the collected water remains clean and safe.
-                        In addition to storage, many systems are designed to
-                        recharge groundwater by directing excess water into
-                        recharge pits, trenches, or borewells. This helps
-                        restore declining water tables and supports long-term
-                        water availability.
+                        Modern systems use better technology to
+                        collect and keep water clean. Features like first-flush
+                        devices, different types of filters, and automatic
+                        monitoring systems help improve water quality. These
+                        systems can also help refill groundwater by sending
+                        extra water into recharge pits, trenches, or borewells.
+                        This helps increase groundwater levels and ensures water
+                        is available for a longer time.
                       </p>
                       <p className='text-gray-700 text-[15px] md:text-md leading-7 text-justify'>
-                        Water harvested through these systems in {city.city} can
-                        be used for various purposes, including gardening,
-                        cleaning, irrigation, flushing, and industrial
-                        processes. With proper treatment, it can also be made
-                        suitable for drinking. This reduces the strain on
-                        municipal water supplies and lowers water bills for
-                        households and businesses.
+                        The water collected through these systems in {city.city}{' '}
+                        can be used for gardening, cleaning, irrigation, toilet
+                        flushing, and industrial work. With proper treatment, it
+                        can also be used for drinking. This helps reduce the use
+                        of municipal water and lowers water bills for homes and
+                        businesses.
                       </p>
                       <p className='text-gray-700 text-[15px] md:text-md leading-7 text-justify'>
                         The benefits of a water harvesting system in {city.city}{' '}
-                        go beyond cost savings. It helps prevent urban flooding
-                        by managing excess rainwater and reduces soil erosion.
-                        Moreover, it promotes environmental sustainability by
-                        conserving water and supporting ecological balance.
+                        are not just limited to saving money. It also helps
+                        reduce urban flooding by collecting excess rainwater and
+                        prevents soil erosion. It helps save water, protect the
+                        environment, and maintain a natural balance.
                       </p>
                       <p className='text-gray-700 text-[15px] md:text-md leading-7 text-justify'>
                         In conclusion, a{' '}

@@ -74,7 +74,13 @@ const Rainwater_Harvesting_System = () => {
                   </p>
 
                   <p>
-                    The basic components of a rainwater harvesting system
+                    The basic components of a{' '}
+                    <Link
+                      className='text-sky-500 font-semibold hover:underline'
+                      href='/'
+                    >
+                      Rainwater Harvesting System
+                    </Link>{' '}
                     include a catchment area, conveyance system, filtration
                     unit, storage tank, and distribution system. The catchment
                     area is usually a rooftop or open surface where rainwater is
@@ -85,20 +91,14 @@ const Rainwater_Harvesting_System = () => {
                   </p>
 
                   <p>
-                    <Link
-                      className='text-sky-500 font-semibold hover:underline'
-                      href='/modular-rainwater-harvesting-system'
-                    >
-                      Modern Rainwater Harvesting Systems
-                    </Link>{' '}
-                    are designed with advanced filtration technologies and
-                    durable storage solutions to ensure water quality and
-                    longevity. These systems can be easily integrated into
-                    residential buildings, commercial complexes, and industrial
-                    facilities. In addition to storage, some systems are
-                    designed for groundwater recharge, where excess water is
-                    directed into recharge pits or borewells to replenish
-                    underground water levels.
+                    Modern Rainwater Harvesting Systems are designed with
+                    advanced filtration technologies and durable storage
+                    solutions to ensure water quality and longevity. These
+                    systems can be easily integrated into residential buildings,
+                    commercial complexes, and industrial facilities. In addition
+                    to storage, some systems are designed for groundwater
+                    recharge, where excess water is directed into recharge pits
+                    or borewells to replenish underground water levels.
                   </p>
 
                   <p>
@@ -142,14 +142,9 @@ const Rainwater_Harvesting_System = () => {
                     </h3>
 
                     <p className='text-gray-600 leading-7'>
-                      <Link
-                        href={'/'}
-                        className='font-semibold text-green-500 hover:text-sky-500'
-                      >
-                        Rainwater harvesting
-                      </Link>{' '}
-                      helps conserve water, reduce groundwater dependency, and
-                      support eco-friendly urban development.
+                      Rainwater harvesting helps conserve water, reduce
+                      groundwater dependency, and support eco-friendly urban
+                      development.
                     </p>
                   </div>
 

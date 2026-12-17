@@ -18,7 +18,7 @@ const Hero3 = () => {
 
               {/* Heading */}
               <h2 className='text-2xl md:text-4xl font-bold text-gray-900 leading-tight mb-4'>
-                <span className='text-sky-600'>Rooftop</span> Rainwater
+                <bold className='text-sky-600'>Rooftop</bold> Rainwater
                 Harvesting System
               </h2>
 

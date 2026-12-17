@@ -14,13 +14,11 @@ const Water_Harvesting_System = () => {
     keyword:
       'water harvesting system, rainwater harvesting system, water conservation system, rainwater collection system, sustainable water management, groundwater recharge system, rooftop rainwater harvesting, water storage tank, rainwater filtration system, eco-friendly water solution, urban water conservation, commercial water harvesting, industrial water harvesting, domestic water harvesting system, stormwater management system, water saving technology, groundwater replenishment, sustainable water conservation',
     canonical: 'https://www.inrainwaterharvesting.com/water-harvesting-system',
-    ogTitle:
-      'Water Harvesting System | GeoTech Ecosystem',
+    ogTitle: 'Water Harvesting System | GeoTech Ecosystem',
     ogDescription:
       'Discover water harvesting systems for sustainable water collection, storage, and groundwater recharge. Reduce water scarcity, lower water bills, and support eco-friendly water conservation for residential, commercial, and industrial use.',
     ogUrl: 'https://www.inrainwaterharvesting.com/water-harvesting-system',
-    twittertitle:
-      'Water Harvesting System | GeoTech Ecosystem',
+    twittertitle: 'Water Harvesting System | GeoTech Ecosystem',
     twitterdescription:
       'Discover water harvesting systems for sustainable water collection, storage, and groundwater recharge. Reduce water scarcity, lower water bills, and support eco-friendly water conservation for residential, commercial, and industrial use.'
   }
@@ -69,72 +67,68 @@ const Water_Harvesting_System = () => {
                     {/* INTRO */}
                     <div className='bg-white border space-y-3 border-slate-200 rounded-[32px] p-6 md:p-10 shadow-lg'>
                       <p className='text-gray-700 text-[15px] md:text-md leading-7 text-justify'>
-                        A water harvesting system is a sustainable method of
-                        collecting, storing, and managing water from natural
-                        sources such as rainfall and surface runoff. It plays a
-                        crucial role in addressing water scarcity, especially in
-                        urban and semi-urban areas where the demand for water is
-                        continuously increasing. By capturing and reusing water,
-                        these systems help conserve valuable resources and
-                        reduce dependence on external water supplies.
-                      </p>
-                      <p className='text-gray-700 text-[15px] md:text-md leading-7 text-justify'>
-                        The most common type of water harvesting system is{' '}
+                        A{' '}
                         <Link
-                          href={'/rainwater-harvesting-system'}
+                          href={'/'}
                           className='font-semibold text-green-500 hover:text-sky-500'
                         >
-                          rainwater harvesting
-                        </Link>
-                        , where water is collected from rooftops, open areas, or
-                        paved surfaces. The system typically consists of a
-                        catchment area, gutters or pipelines, filtration units,
-                        storage tanks, and distribution mechanisms. The
-                        collected water passes through filters that remove dust,
-                        leaves, and other impurities before being stored for
-                        later use.
+                          water harvesting system
+                        </Link>{' '}
+                        is a simple way to collect, store, and manage water from
+                        sources like rain and surface runoff. It helps reduce
+                        water shortages, especially in cities and nearby areas
+                        where the demand for water is growing. By collecting and
+                        reusing water, these systems help save water and reduce
+                        dependence on outside water sources.
                       </p>
                       <p className='text-gray-700 text-[15px] md:text-md leading-7 text-justify'>
-                        Modern water harvesting systems are designed with
-                        advanced technologies to improve efficiency and water
-                        quality. Features such as first-flush devices,
-                        multi-layer filtration, and automated monitoring systems
-                        ensure that the collected water remains clean and safe.
-                        In addition to storage, many systems are designed to
-                        recharge groundwater by directing excess water into
-                        recharge pits, trenches, or borewells. This helps
-                        restore declining water tables and supports long-term
-                        water availability.
+                        The most common type of water harvesting system is
+                        rainwater harvesting, where rainwater is collected from
+                        rooftops, open areas, and paved surfaces. The system
+                        usually includes a collection area, gutters or pipes,
+                        filters, storage tanks, and a water distribution system.
+                        Before storage, the collected rainwater passes through
+                        filters that remove dust, leaves, and other dirt. The
+                        filtered water is then stored for future use.
                       </p>
                       <p className='text-gray-700 text-[15px] md:text-md leading-7 text-justify'>
-                        Water harvested through these systems can be used for
-                        various purposes, including gardening, cleaning,
-                        irrigation, flushing, and industrial processes. With
-                        proper treatment, it can also be made suitable for
-                        drinking. This reduces the strain on municipal water
-                        supplies and lowers water bills for households and
-                        businesses.
+                        Modern systems use improved technology to collect and
+                        filter water more effectively. Features like first-flush
+                        devices, multi-layer filters, and automatic monitoring
+                        systems help keep the collected water clean. Along with
+                        storing water, many systems also help recharge
+                        groundwater by sending extra water into recharge pits,
+                        trenches, or borewells. This helps increase underground
+                        water levels and maintain water availability for the
+                        future.
                       </p>
                       <p className='text-gray-700 text-[15px] md:text-md leading-7 text-justify'>
-                        The benefits of a water harvesting system go beyond cost
-                        savings. It helps prevent urban flooding by managing
-                        excess rainwater and reduces soil erosion. Moreover, it
-                        promotes environmental sustainability by conserving
-                        water and supporting ecological balance.
+                        The collected water can be used for many purposes, such
+                        as gardening, cleaning, irrigation, toilet flushing, and
+                        industrial work. With proper treatment, it can also be
+                        used for drinking. This helps reduce dependence on
+                        municipal water supplies and lowers water bills for
+                        homes and businesses.
                       </p>
                       <p className='text-gray-700 text-[15px] md:text-md leading-7 text-justify'>
-                        In conclusion, a water harvesting system is a practical
-                        and eco-friendly solution for efficient water
-                        management. Its adoption is essential for ensuring a
-                        reliable water supply and building a sustainable future
-                        for coming generations.
+                        A water harvesting system offers benefits beyond saving
+                        money. It helps manage excess rainwater, reduce urban
+                        flooding, and prevent soil erosion. It also helps save
+                        water, protect the environment, and maintain a natural
+                        balance.
+                      </p>
+                      <p className='text-gray-700 text-[15px] md:text-md leading-7 text-justify'>
+                        In conclusion, this system is a simple and eco-friendly
+                        way to manage water. It helps maintain a steady water
+                        supply and supports a better future for the next
+                        generations.
                       </p>
                     </div>
 
                     {/* BEST CHOICE */}
                     <div className='bg-gradient-to-r from-sky-600 to-cyan-600 rounded-[32px] p-6 md:p-10 text-white shadow-2xl'>
                       <h2 className='text-2xl md:text-3xl font-bold mb-3'>
-                        Best Choice for Rainwater Harvesting Solutions
+                        Best Choice for Water Harvesting System
                       </h2>
 
                       <p className='leading-7 text-slate-100 text-[16px] md:text-md'>

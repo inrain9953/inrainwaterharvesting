@@ -86,10 +86,10 @@ const Hero6 = () => {
               Sustainable Water Solutions
             </span>
 
-            <h3 className='text-2xl md:text-4xl font-bold text-gray-900 leading-tight mb-3'>
+            <h2 className='text-2xl md:text-4xl font-bold text-gray-900 leading-tight mb-3'>
               Water Harvesting System
-              <span className='text-sky-600'> in India</span>
-            </h3>
+              <bold className='text-sky-600'> in India</bold>
+            </h2>
 
             <div className='space-y-4 text-gray-600 text-base md:text-md leading-7 text-justify'>
               <p>

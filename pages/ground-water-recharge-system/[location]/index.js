@@ -12,17 +12,15 @@ export default function RainwaterHarvestingTankLocationPage ({ city, slug }) {
   const subheading = 'Modular Rainwater Harvesting'
   const page = 'ground-water-recharge-system'
   const data = {
-    title: `${heading} in ${city.city}` + ' ' + '|' + ' ' + 'GeoTech Ecosystem',
-    desc: `Get the best ${heading} in ${city.city}. We have high-quality ${heading} for your requirement. Our ${heading} Service Provider in ${city.city} will help you & easy to install. Contact now`,
+    title: `${heading} in ${city.city}`,
+    desc: `Get the best ${heading} in ${city.city}. We have the best quality ${heading} for your requirement. Contact now`,
     keyword: `${heading} in ${city.city}, ${subheading} in ${city.city}, Rainwater Harvesting Tank in ${city.city}, Polymer Type Rainwater Harvesting System in ${city.city}, Storm water Management in ${city.city}`,
     canonical: `https://www.inrainwaterharvesting.com/${page}/${slug}`,
-    ogTitle:
-      `${heading} in ${city.city}` + ' ' + '|' + ' ' + 'GeoTech Ecosystem',
-    ogDescription: `Get the best ${heading} in ${city.city}. We have high-quilt ${heading} for your need & requirement. Our ${heading} Service Provider in ${city.city} will help you & easy to install. Contact now`,
+    ogTitle: `${heading} in ${city.city}`,
+    ogDescription: `Get the best ${heading} in ${city.city}. We have the best quality ${heading} for your need & requirement. Contact now`,
     ogUrl: `https://www.inrainwaterharvesting.com/${page}/${slug}`,
-    twittertitle:
-      `${heading} in ${city.city}` + ' ' + '|' + ' ' + 'GeoTech Ecosystem',
-    twitterdescription: `Get the best ${heading} in ${city.city}. We have high-quilt ${heading} for your need & requirement. Our ${heading} Service Provider in ${city.city} will help you & easy to install. Contact now`
+    twittertitle: `${heading} in ${city.city}`,
+    twitterdescription: `Get the best ${heading} in ${city.city}. We have the best quality ${heading} for your need & requirement. Contact now`
   }
   return (
     <>
@@ -79,12 +77,11 @@ export default function RainwaterHarvestingTankLocationPage ({ city, slug }) {
                         <bold className='font-semibold'>
                           {heading} in {city.city}{' '}
                         </bold>
-                        is an effective method used to replenish underground
-                        water levels by allowing rainwater or surface water to
-                        percolate into the soil. It plays a crucial role in
-                        maintaining the balance of the water cycle, especially
-                        in urban and industrial areas where excessive water
-                        extraction has led to declining groundwater levels.
+                        helps increase underground water levels by allowing
+                        rainwater or surface water to soak into the soil. It
+                        helps maintain ground water levels, especially in urban
+                        and industrial areas where excessive use of ground water
+                        has caused water levels to drop.
                       </p>
                       <p className='text-gray-700 text-[15px] md:text-md leading-7 text-justify'>
                         The system works by collecting rainwater from rooftops,
@@ -99,32 +96,29 @@ export default function RainwaterHarvestingTankLocationPage ({ city, slug }) {
                       </p>
                       <p className='text-gray-700 text-[15px] md:text-md leading-7 text-justify'>
                         Modern{' '}
-                        <bold className='font-semibold'>
-                          {heading} in {city.city}{' '}
-                        </bold>{' '}
-                        incorporate advanced techniques like modular recharge
-                        chambers, borewell recharge systems, and injection
-                        wells. These systems are designed to handle large
-                        volumes of water efficiently while occupying minimal
-                        space. In addition, geotextile filters and silt traps
-                        are used to enhance filtration and prevent clogging,
-                        thereby increasing the lifespan and performance of the
-                        system.
-                      </p>
-                      <p className='text-gray-700 text-[15px] md:text-md leading-7 text-justify'>
-                        One of the main benefits of a{' '}
                         <Link
                           href={'/'}
                           className='font-semibold text-green-600 hover:text-sky-500'
                         >
                           {heading} in {city.city}{' '}
                         </Link>{' '}
-                        is the restoration of depleted aquifers. It helps
-                        improve water availability for domestic, agricultural,
-                        and industrial use. Furthermore, it reduces surface
-                        runoff, prevents waterlogging, and minimizes the risk of
-                        urban flooding during heavy rainfall. Over time, it also
-                        improves groundwater quality through natural filtration.
+                        use different methods, such as modular recharge
+                        chambers, borewell recharge systems, and injection
+                        wells. These systems can handle large amounts of water
+                        while taking up less space. Geotextile filters and silt
+                        traps are also used to improve filtration and prevent
+                        blockages. This helps the system last longer and work
+                        properly.
+                      </p>
+                      <p className='text-gray-700 text-[15px] md:text-md leading-7 text-justify'>
+                        One of the main benefits of this system in {city.city}{' '}
+                        is that it helps restore underground water levels. It
+                        improves water availability for homes, farming, and
+                        industries. It also reduces rainwater runoff, prevents
+                        waterlogging, and helps reduce the risk of flooding
+                        during heavy rainfall. Over time, natural filtration
+                        through the soil can also help improve ground water
+                        quality.
                       </p>
                       <p className='text-gray-700 text-[15px] md:text-md leading-7 text-justify'>
                         <bold
@@ -140,10 +134,10 @@ export default function RainwaterHarvestingTankLocationPage ({ city, slug }) {
                         solution for water conservation.
                       </p>
                       <p className='text-gray-700 text-[15px] md:text-md leading-7 text-justify'>
-                        In conclusion, a groundwater recharge system is a smart
-                        and responsible approach to managing water resources. By
-                        implementing such systems, individuals and organizations
-                        can contribute to water sustainability while reducing
+                        In conclusion, a this system is a smart and responsible
+                        approach to managing water resources. By implementing
+                        such systems, individuals and organizations can
+                        contribute to water sustainability while reducing
                         dependence on external water supplies.
                       </p>
                     </div>
@@ -156,11 +150,12 @@ export default function RainwaterHarvestingTankLocationPage ({ city, slug }) {
 
                       <p className='leading-7 text-slate-100 text-[16px] md:text-md'>
                         GeoTech Ecosystem is the best {heading} supplier in{' '}
-                        {city.city}, providing top-quality products and
-                        services. With extensive experience and expertise, we
-                        offer customized solutions, durable tanks, efficient
-                        filters, and reliable pumps. Trust GeoTech Ecosystem for
-                        all your rainwater harvesting needs.
+                        {city.city}, offering quality products and reliable
+                        services. With our experience and knowledge, we provide
+                        solutions based on each project's needs. Our systems
+                        include durable tanks, effective filters, and reliable
+                        pumps. You can contact GeoTech Ecosystem for your
+                        rainwater harvesting and ground water recharge needs.
                       </p>
                     </div>
                   </div>
@@ -195,9 +190,14 @@ export default function RainwaterHarvestingTankLocationPage ({ city, slug }) {
                       </h3>
 
                       <p className='text-gray-700 leading-7'>
-                        {subheading} in {city.city} helps conserve water, reduce
-                        groundwater dependency, and support eco-friendly urban
-                        development.
+                        <Link
+                          className='font-semibold text-green-600 hover:text-sky-500'
+                          href={`/modular-rainwater-harvesting-system/${city.slug}`}
+                        >
+                          {subheading} in {city.city}
+                        </Link>{' '}
+                        helps conserve water, reduce groundwater dependency, and
+                        support eco-friendly urban development.
                       </p>
                     </div>
 

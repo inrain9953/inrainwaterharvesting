@@ -19,12 +19,10 @@ export default function ModularRainwaterHarvestingSystemLocationPage ({
     desc: `Get the best ${heading} in ${city.city}. We have high-quality ${heading} for your requirement. Our ${heading} Service Provider in ${city.city} will help you & easy to install. Contact now`,
     keyword: `${heading} in ${city.city}, ${subheading} in ${city.city}, Rainwater Harvesting Tank in ${city.city}, Polymer Type Rainwater Harvesting System in ${city.city}, Storm water Management in ${city.city}`,
     canonical: `https://www.inrainwaterharvesting.com/${page}/${slug}`,
-    ogTitle:
-      `${heading} in ${city.city}`,
+    ogTitle: `${heading} in ${city.city}`,
     ogDescription: `Get the best ${heading} in ${city.city}. We have high-quilt ${heading} for your need & requirement. Our ${heading} Service Provider in ${city.city} will help you & easy to install. Contact now`,
     ogUrl: `https://www.inrainwaterharvesting.com/${page}/${slug}`,
-    twittertitle:
-      `${heading} in ${city.city}`,
+    twittertitle: `${heading} in ${city.city}`,
     twitterdescription: `Get the best ${heading} in ${city.city}. We have high-quilt ${heading} for your need & requirement. Our ${heading} Service Provider in ${city.city} will help you & easy to install. Contact now`
   }
   return (
@@ -78,16 +76,15 @@ export default function ModularRainwaterHarvestingSystemLocationPage ({
                     {/* INTRO */}
                     <div className='bg-white border space-y-3 border-slate-200 rounded-[32px] p-6 md:p-10 shadow-lg'>
                       <p className='text-gray-700 text-[15px] md:text-md leading-7 text-justify'>
-                        {heading} in {city.city} is an eco-friendly and
-                        sustainable method of collecting and storing rainwater
-                        for future use. With the increasing water scarcity in
-                        urban areas like {city.city}, implementing a rainwater
-                        harvesting system has become crucial. Noida, a
-                        fast-developing city in Uttar Pradesh, faces water
-                        shortages due to overexploitation of groundwater and
-                        inadequate rainfall. Therefore, adopting it can help
-                        alleviate the water crisis and ensure a sustainable
-                        water supply.
+                        {heading} in {city.city} is an eco-friendly way to
+                        collect and store rainwater for future use. With water
+                        shortages increasing in cities like {city.city},
+                        installing rainwater harvesting systems has become
+                        important. {city.city}, a fast-growing city and also
+                        faces water shortages due to excessive ground water use
+                        and low rainfall. Adopting rainwater harvesting systems
+                        can help reduce water shortages and provide a more
+                        reliable water supply.
                       </p>
                     </div>
 

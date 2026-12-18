@@ -10,18 +10,18 @@ import Link from 'next/link'
 const Rooftop_Rainwater_Harvesting = () => {
   const data = {
     title: 'Rooftop Rainwater Harvesting System | GeoTech Ecosystem',
-    desc: 'Learn about rooftop rainwater harvesting, an efficient water conservation system for collecting, storing, and recharging rainwater. Reduce water bills, conserve resources, and support sustainable water management for homes, offices, and industries.',
+    desc: 'Learn about rooftop rainwater harvesting system, an efficient water conservation system for collecting, storing, and recharging rainwater. Reduce water bills, conserve resources.',
     keyword:
-      'rooftop rainwater harvesting, rooftop rainwater harvesting system, rainwater harvesting, water conservation system, rooftop water collection, groundwater recharge system, rainwater storage solution, rooftop water harvesting, sustainable water management, urban water conservation, rainwater filtration system, domestic rainwater harvesting, commercial rainwater harvesting, industrial rainwater harvesting, water saving solutions, groundwater replenishment, eco-friendly water conservation, rainwater harvesting benefits',
+      'rooftop rainwater harvesting system, rainwater harvesting system, rooftop water collection, groundwater recharge system, rainwater storage solution, rooftop water harvesting, sustainable water management, rainwater harvesting benefits',
     canonical:
       'https://www.inrainwaterharvesting.com/rooftop-rainwater-harvesting',
     ogTitle: 'Rooftop Rainwater Harvesting System | GeoTech Ecosystem',
     ogDescription:
-      'Learn about rooftop rainwater harvesting, an efficient water conservation system for collecting, storing, and recharging rainwater. Reduce water bills, conserve resources, and support sustainable water management for homes, offices, and industries.',
+      'Learn about rooftop rainwater harvesting system, an efficient water conservation system for collecting, storing, and recharging rainwater. Reduce water bills, conserve resources.',
     ogUrl: 'https://www.inrainwaterharvesting.com/rooftop-rainwater-harvesting',
     twittertitle: 'Rooftop Rainwater Harvesting System | GeoTech Ecosystem',
     twitterdescription:
-      'Learn about rooftop rainwater harvesting, an efficient water conservation system for collecting, storing, and recharging rainwater. Reduce water bills, conserve resources, and support sustainable water management for homes, offices, and industries.'
+      'Learn about rooftop rainwater harvesting system, an efficient water conservation system for collecting, storing, and recharging rainwater. Reduce water bills, conserve resources.'
   }
   return (
     <>
@@ -52,7 +52,7 @@ const Rooftop_Rainwater_Harvesting = () => {
                 </span>
 
                 <h1 className='text-3xl md:text-5xl font-bold text-white leading-tight drop-shadow-lg'>
-                  Rooftop Rainwater Harvesting
+                  Rooftop Rainwater Harvesting System
                 </h1>
               </div>
             </div>
@@ -65,7 +65,7 @@ const Rooftop_Rainwater_Harvesting = () => {
                 {/* LEFT CONTENT */}
                 <div className='space-y-3 text-gray-600 text-base md:text-md leading-7 text-justify'>
                   <p>
-                    Rooftop Rainwater Harvesting is a simple yet highly
+                    Rooftop Rainwater Harvesting System is a simple yet highly
                     effective method of collecting and storing rainwater from
                     the roofs of buildings for future use. It is one of the most
                     widely adopted water conservation techniques, especially in
@@ -84,35 +84,35 @@ const Rooftop_Rainwater_Harvesting = () => {
                   </p>
 
                   <p>
-                    One of the major advantages of{' '}
+                    One of the main benefits of a{' '}
                     <Link
                       href={'/'}
                       className='font-semibold text-green-500 hover:text-sky-500'
                     >
-                      rooftop rainwater harvesting
+                      Rooftop Rainwater Harvesting System
                     </Link>{' '}
-                    is its cost-effectiveness and ease of installation. It does
-                    not require large land areas or complex infrastructure,
-                    making it suitable for homes, offices, schools, and
-                    industrial buildings. Additionally, it helps reduce
-                    dependency on municipal water supply and lowers water bills.
+                    is that it is affordable and easy to install. It does not
+                    need a large space or complicated setup, making it suitable
+                    for homes, offices, schools, and industrial buildings. It
+                    also helps reduce the use of municipal water and lowers
+                    water bills.
                   </p>
 
                   <p>
                     This system also plays a crucial role in environmental
                     conservation. By capturing rainwater, it reduces surface
                     runoff, prevents soil erosion, and minimizes the risk of
-                    urban flooding. Furthermore, it helps in recharging
-                    groundwater, which is essential for maintaining the natural
-                    water cycle.
+                    urban flooding. Furthermore, it helps in recharging ground
+                    water, which is essential for maintaining the natural water
+                    cycle.
                   </p>
 
                   <p>
-                    Overall, Rooftop Rainwater Harvesting is a sustainable and
-                    practical solution for managing water resources. It not only
-                    addresses water shortages but also promotes responsible
-                    water usage, making it an essential practice for a greener
-                    and more secure future.
+                    Overall, Rooftop Rainwater Harvesting System is a
+                    sustainable and practical solution for managing water
+                    resources. It not only addresses water shortages but also
+                    promotes responsible water usage, making it an essential
+                    practice for a greener and more secure future.
                   </p>
                 </div>
 

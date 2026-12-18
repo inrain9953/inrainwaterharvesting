@@ -487,23 +487,20 @@ export default function RainwaterHarvestingDelhiNCR () {
   const [openService, setOpenService] = useState(0)
 
   const data = {
-    title:
-      'Rainwater Harvesting Service Provider in Delhi NCR',
-    desc: 'GeoTech Ecosystem provides reliable rainwater harvesting solutions across Delhi NCR, including groundwater recharge, modular systems, filtration and stormwater management.',
+    title: 'Rainwater Harvesting Service Provider in Delhi NCR',
+    desc: 'Find the best rainwater harvesting service provider in Delhi NCR. GeoTech Ecosystem offers rooftop rainwater harvesting, groundwater recharge, modular systems, filtration and stormwater management solutions.',
     keyword:
       'Rainwater harvesting company in Delhi NCR, Rainwater harvesting services Delhi, Rainwater harvesting in Gurgaon, Rainwater harvesting in Noida, rainwater harvesting system, rooftop rainwater harvesting, rainwater collection system, rainwater filtration system, groundwater recharge system, modular rainwater harvesting, commercial water management, water conservation, rainwater harvesting India',
     canonical:
       'https://www.inrainwaterharvesting.com/rainwater-harvesting-service-provider-in-delhi-ncr',
-    ogTitle:
-      'Rainwater Harvesting Service Provider in Delhi NCR',
+    ogTitle: 'Rainwater Harvesting Service Provider in Delhi NCR',
     ogDescription:
-      'GeoTech Ecosystem provides reliable rainwater harvesting solutions across Delhi NCR, including groundwater recharge, modular systems, filtration and stormwater management.',
+      'Find the best rainwater harvesting service provider in Delhi NCR. GeoTech Ecosystem offers rooftop rainwater harvesting, groundwater recharge, modular systems, filtration and stormwater management solutions.',
     ogUrl:
       'https://www.inrainwaterharvesting.com/rainwater-harvesting-service-provider-in-delhi-ncr',
-    twittertitle:
-      'Rainwater Harvesting Service Provider in Delhi NCR',
+    twittertitle: 'Rainwater Harvesting Service Provider in Delhi NCR',
     twitterdescription:
-      'GeoTech Ecosystem provides reliable rainwater harvesting solutions across Delhi NCR, including groundwater recharge, modular systems, filtration and stormwater management.'
+      'Find the best rainwater harvesting service provider in Delhi NCR. GeoTech Ecosystem offers rooftop rainwater harvesting, groundwater recharge, modular systems, filtration and stormwater management solutions.'
   }
 
   return (
@@ -522,9 +519,9 @@ export default function RainwaterHarvestingDelhiNCR () {
             className='w-full h-68 block'
           />
           <div className='max-w-6xl mx-auto px-6 py-10'>
-            <p className='text-amber-400 text-sm font-semibold uppercase tracking-widest mb-3'>
+            <span className='text-amber-400 text-xs font-semibold uppercase tracking-widest mb-3'>
               Reliable Rainwater Harvesting Solutions for a Water-Secure Future
-            </p>
+            </span>
             <h1 className='text-3xl md:text-4xl font-bold text-white max-w-3xl leading-tight mb-5'>
               Rainwater Harvesting Service Provider in Delhi NCR
             </h1>
@@ -538,7 +535,11 @@ export default function RainwaterHarvestingDelhiNCR () {
             <p className='text-blue-100/80 max-w-2xl mb-3'>
               A properly designed{' '}
               <strong className='text-white font-semibold'>
-                <a className='underline' target='_blank' href='/'>
+                <a
+                  className='underline'
+                  target='_blank'
+                  href='/rainwater-harvesting-system'
+                >
                   Rainwater Harvesting System
                 </a>
               </strong>{' '}
@@ -581,9 +582,6 @@ export default function RainwaterHarvestingDelhiNCR () {
 
         {/* ==================== WHY IT MATTERS IN DELHI-NCR ==================== */}
         <section className='max-w-6xl mx-auto px-6 py-10'>
-          <p className='text-sky-600 text-sm font-semibold uppercase tracking-widest mb-3'>
-            Local Context
-          </p>
           <h2 className='text-2xl md:text-3xl font-bold text-blue-950 mb-6 max-w-2xl'>
             Why Rainwater Harvesting Matters in Delhi-NCR
           </h2>
@@ -646,9 +644,9 @@ export default function RainwaterHarvestingDelhiNCR () {
         {/* ============================ SERVICES ============================ */}
         <section className='bg-slate-50'>
           <div className='max-w-6xl mx-auto px-6 py-10'>
-            <p className='text-sky-600 text-sm font-semibold uppercase tracking-widest mb-3'>
+            <span className='text-sky-600 text-xs font-semibold uppercase tracking-widest mb-3'>
               What We Do
-            </p>
+            </span>
             <h2 className='text-2xl md:text-3xl font-bold text-blue-950 mb-2'>
               Our Rainwater Harvesting Services
             </h2>
@@ -698,9 +696,9 @@ export default function RainwaterHarvestingDelhiNCR () {
 
         {/* ============================ HOW IT WORKS ============================ */}
         <section className='max-w-6xl mx-auto px-6 py-10'>
-          <p className='text-sky-600 text-sm font-semibold uppercase tracking-widest mb-3'>
+          <span className='text-sky-600 text-xs font-semibold uppercase tracking-widest mb-3'>
             The Process
-          </p>
+          </span>
           <h2 className='text-2xl md:text-3xl font-bold text-blue-950 mb-2'>
             How Our Rainwater Harvesting System Works
           </h2>
@@ -738,9 +736,9 @@ export default function RainwaterHarvestingDelhiNCR () {
         {/* ==================== SOLUTIONS FOR DIFFERENT PROJECTS ==================== */}
         <section className='bg-blue-950'>
           <div className='max-w-6xl mx-auto px-6 py-10'>
-            <p className='text-amber-400 text-sm font-semibold uppercase tracking-widest mb-3'>
+            <span className='text-amber-400 text-xs font-semibold uppercase tracking-widest mb-3'>
               Who We Serve
-            </p>
+            </span>
             <h2 className='text-2xl md:text-3xl font-bold text-white mb-2'>
               Rainwater Harvesting Solutions for Different Projects
             </h2>
@@ -765,9 +763,9 @@ export default function RainwaterHarvestingDelhiNCR () {
 
         {/* ============================ WHY CHOOSE US ============================ */}
         <section className='max-w-6xl mx-auto px-6 py-10'>
-          <p className='text-sky-600 text-sm font-semibold uppercase tracking-widest mb-3'>
+          <span className='text-sky-600 text-xs font-semibold uppercase tracking-widest mb-3'>
             The GeoTech Ecosystem Difference
-          </p>
+          </span>
           <h2 className='text-2xl md:text-3xl font-bold text-blue-950 mb-2'>
             Why Choose GeoTech Ecosystem?
           </h2>
@@ -777,8 +775,8 @@ export default function RainwaterHarvestingDelhiNCR () {
               rainwater harvesting service
             </a>{' '}
             provider is important because the performance of a system depends
-            heavily on its design. At GeoTech Ecosystem, we focus on
-            developing solutions around the actual requirements of each project.
+            heavily on its design. At GeoTech Ecosystem, we focus on developing
+            solutions around the actual requirements of each project.
           </p>
 
           <div className='grid sm:grid-cols-2 lg:grid-cols-5 gap-6'>
@@ -802,9 +800,9 @@ export default function RainwaterHarvestingDelhiNCR () {
         {/* ============================ SERVING DELHI-NCR ============================ */}
         <section className='bg-slate-50'>
           <div className='max-w-6xl mx-auto px-6 py-10'>
-            <p className='text-sky-600 text-sm font-semibold uppercase tracking-widest mb-3'>
+            <span className='text-sky-600 text-xs font-semibold uppercase tracking-widest mb-3'>
               Coverage
-            </p>
+            </span>
             <h2 className='text-2xl md:text-3xl font-bold text-blue-950 mb-2'>
               Serving Delhi-NCR
             </h2>
@@ -840,9 +838,9 @@ export default function RainwaterHarvestingDelhiNCR () {
         <section className='max-w-6xl mx-auto px-6 py-10'>
           <div className='grid md:grid-cols-2 gap-12'>
             <div>
-              <p className='text-sky-600 text-sm font-semibold uppercase tracking-widest mb-3'>
+              <span className='text-sky-600 text-xs font-semibold uppercase tracking-widest mb-3'>
                 Beyond Installation
-              </p>
+              </span>
               <h2 className='text-2xl md:text-3xl font-bold text-blue-950 mb-4'>
                 More Than Rainwater Harvesting — Better Water Management
               </h2>
@@ -883,9 +881,9 @@ export default function RainwaterHarvestingDelhiNCR () {
           <div className='absolute -right-24 -top-24 w-72 h-72 rounded-full bg-sky-500/10' />
           <div className='absolute -left-16 bottom-0 w-56 h-56 rounded-full bg-amber-400/10' />
           <div className='relative max-w-6xl mx-auto px-6 py-16 md:py-20'>
-            <p className='text-amber-400 text-sm font-semibold uppercase tracking-widest mb-3'>
+            <span className='text-amber-400 text-xs font-semibold uppercase tracking-widest mb-3'>
               Build a Smarter Rainwater Management System
-            </p>
+            </span>
             <h2 className='text-3xl md:text-4xl font-bold text-white mb-5 max-w-2xl'>
               Let's Make Every Drop Count
             </h2>

@@ -8,21 +8,19 @@ import Navbar from '@/components/Navbar/Navbar'
 import Footer from '@/components/Footer/Footer'
 
 export default function RooftopRainwaterHarvestingLocationPage ({ city, slug }) {
-  const heading = 'Rooftop Rainwater Harvesting'
-  const subheading = 'Modular Rainwater Harvesting'
+  const heading = 'Rooftop Rainwater Harvesting System'
+  const subheading = 'Modular Rainwater Harvesting System'
   const page = 'rooftop-rainwater-harvesting'
   const data = {
-    title: `${heading} in ${city.city}` + ' ' + '|' + ' ' + 'GeoTech Ecosystem',
-    desc: `Get the best ${heading} in ${city.city}. We have high-quality ${heading} for your requirement. Our ${heading} Service Provider in ${city.city} will help you & easy to install. Contact now`,
-    keyword: `${heading} in ${city.city}, ${subheading} in ${city.city}, Rainwater Harvesting Tank in ${city.city}, Polymer Type Rainwater Harvesting System in ${city.city}, Storm water Management in ${city.city}`,
+    title: `${heading} in ${city.city}`,
+    desc: `Get the best ${heading} in ${city.city}. We have high-quality ${heading} for your requirement. Contact now`,
+    keyword: `${heading} in ${city.city}, ${subheading} in ${city.city}, Rainwater Harvesting Tank in ${city.city}, Storm water Management in ${city.city}`,
     canonical: `https://www.inrainwaterharvesting.com/${page}/${slug}`,
-    ogTitle:
-      `${heading} in ${city.city}` + ' ' + '|' + ' ' + 'GeoTech Ecosystem',
-    ogDescription: `Get the best ${heading} in ${city.city}. We have high-quilt ${heading} for your need & requirement. Our ${heading} Service Provider in ${city.city} will help you & easy to install. Contact now`,
+    ogTitle: `${heading} in ${city.city}`,
+    ogDescription: `Get the best ${heading} in ${city.city}. We have high-quality ${heading} for your need & requirement. Contact now`,
     ogUrl: `https://www.inrainwaterharvesting.com/${page}/${slug}`,
-    twittertitle:
-      `${heading} in ${city.city}` + ' ' + '|' + ' ' + 'GeoTech Ecosystem',
-    twitterdescription: `Get the best ${heading} in ${city.city}. We have high-quilt ${heading} for your need & requirement. Our ${heading} Service Provider in ${city.city} will help you & easy to install. Contact now`
+    twittertitle: `${heading} in ${city.city}`,
+    twitterdescription: `Get the best ${heading} in ${city.city}. We have high-quality ${heading} for your need & requirement. Contact now`
   }
   return (
     <>
@@ -110,12 +108,12 @@ export default function RooftopRainwaterHarvestingLocationPage ({ city, slug }) 
                         lowers water bills.
                       </p>
                       <p className='text-gray-700 text-[15px] md:text-md leading-7 text-justify'>
-                        This system also plays a crucial role in environmental
-                        conservation. By capturing rainwater, it reduces surface
-                        runoff, prevents soil erosion, and minimizes the risk of
-                        urban flooding. Furthermore, it helps in recharging
-                        groundwater, which is essential for maintaining the
-                        natural water cycle.
+                        This system also helps protect the environment. By
+                        collecting rainwater, it reduces water flowing over the
+                        ground, prevents soil erosion, and helps lower the risk
+                        of urban flooding. It also helps refill groundwater,
+                        which is important for maintaining the natural water
+                        cycle.
                       </p>
                       <p className='text-gray-700 text-[15px] md:text-md leading-7 text-justify'>
                         Overall,{' '}
@@ -136,12 +134,12 @@ export default function RooftopRainwaterHarvestingLocationPage ({ city, slug }) 
                       </h2>
 
                       <p className='leading-7 text-slate-100 text-[16px] md:text-md'>
-                        GeoTech Ecosystem is the best {heading} company in{' '}
-                        {city.city}, providing top-quality products and
-                        services. With extensive experience and expertise, we
-                        offer customized solutions, durable tanks, efficient
-                        filters, and reliable pumps. Trust GeoTech Ecosystem for
-                        all your rainwater harvesting needs.
+                        GeoTech Ecosystem is the best rooftop rainwater
+                        harvesting company in {city.city}, providing top-quality
+                        products and services. With extensive experience and
+                        expertise, we offer customized solutions, durable tanks,
+                        efficient filters, and reliable pumps. Trust GeoTech
+                        Ecosystem for all your rainwater harvesting needs.
                       </p>
                     </div>
                   </div>
@@ -165,12 +163,12 @@ export default function RooftopRainwaterHarvestingLocationPage ({ city, slug }) 
                         Sustainable Water Management
                       </span>
 
-                      <h3 className='text-2xl font-bold text-slate-900 mb-3'>
-                        {heading} in {city.city}
-                      </h3>
+                      <h2 className='text-2xl font-bold text-slate-900 mb-3'>
+                        {subheading} in {city.city}
+                      </h2>
 
                       <p className='text-gray-700 leading-7'>
-                        {heading} in {city.city} helps conserve water, reduce
+                        {subheading} in {city.city} helps conserve water, reduce
                         groundwater dependency, and support eco-friendly urban
                         development.
                       </p>

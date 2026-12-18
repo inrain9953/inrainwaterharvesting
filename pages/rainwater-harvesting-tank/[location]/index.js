@@ -13,16 +13,16 @@ export default function RainwaterHarvestingTankLocationPage ({ city, slug }) {
   const page = 'rainwater-harvesting-tank'
   const data = {
     title: `${heading} in ${city.city}` + ' ' + '|' + ' ' + 'GeoTech Ecosystem',
-    desc: `Get the best ${heading} in ${city.city}. We have high-quality ${heading} for your requirement. Our ${heading} Service Provider in ${city.city} will help you & easy to install. Contact now`,
+    desc: `Get the best ${heading} in ${city.city}. We have high-quality ${heading} for your requirement. Contact now`,
     keyword: `${heading} in ${city.city}, ${subheading} in ${city.city}, Rainwater Harvesting Tank in ${city.city}, Polymer Type Rainwater Harvesting System in ${city.city}, Storm water Management in ${city.city}`,
     canonical: `https://www.inrainwaterharvesting.com/${page}/${slug}`,
     ogTitle:
       `${heading} in ${city.city}` + ' ' + '|' + ' ' + 'GeoTech Ecosystem',
-    ogDescription: `Get the best ${heading} in ${city.city}. We have high-quilt ${heading} for your need & requirement. Our ${heading} Service Provider in ${city.city} will help you & easy to install. Contact now`,
+    ogDescription: `Get the best ${heading} in ${city.city}. We have high-quilt ${heading} for your need & requirement. Contact now`,
     ogUrl: `https://www.inrainwaterharvesting.com/${page}/${slug}`,
     twittertitle:
       `${heading} in ${city.city}` + ' ' + '|' + ' ' + 'GeoTech Ecosystem',
-    twitterdescription: `Get the best ${heading} in ${city.city}. We have high-quilt ${heading} for your need & requirement. Our ${heading} Service Provider in ${city.city} will help you & easy to install. Contact now`
+    twitterdescription: `Get the best ${heading} in ${city.city}. We have high-quilt ${heading} for your need & requirement. Contact now`
   }
   return (
     <>
@@ -55,7 +55,7 @@ export default function RainwaterHarvestingTankLocationPage ({ city, slug }) {
             <div className='absolute inset-0 flex items-center justify-center px-4'>
               <div className='text-center max-w-4xl'>
                 <span className='inline-flex items-center rounded-full bg-white/20 backdrop-blur-md text-white px-5 py-2 text-sm md:text-base font-semibold mb-1 border border-white/30'>
-                  Sustainable Water Solutions
+                  GeoTech Ecosystem - Sustainable Water Solution
                 </span>
 
                 <h1 className='text-3xl md:text-5xl font-bold text-white leading-tight drop-shadow-lg'>
@@ -171,9 +171,9 @@ export default function RainwaterHarvestingTankLocationPage ({ city, slug }) {
                         Sustainable Water Management
                       </span>
 
-                      <h3 className='text-2xl font-bold text-slate-900 mb-3'>
+                      <h2 className='text-2xl font-bold text-slate-900 mb-3'>
                         {heading} in {city.city}
-                      </h3>
+                      </h2>
 
                       <p className='text-gray-700 leading-7'>
                         {heading} in {city.city} helps conserve water, reduce

@@ -8,23 +8,20 @@ import StaticSchema from '@/components/Schema/StaticSchema'
 
 const WaterHarvestingSystem = () => {
   const data = {
-    title:
-      'Water Harvesting System in India | GeoTech',
-    desc: 'Discover water harvesting systems in india for sustainable water collection, storage, and groundwater recharge. Reduce water scarcity, lower water bills, and support eco-friendly water conservation for residential, commercial, and industrial use.',
+    title: 'Water Harvesting System in India | GeoTech Ecosystem',
+    desc: 'Discover water harvesting systems in india for sustainable water collection, storage, and groundwater recharge.',
     keyword:
-      'water harvesting system in india, rainwater harvesting system in india, water conservation system, rainwater collection system, sustainable water management, groundwater recharge system, rooftop rainwater harvesting, water storage tank, rainwater filtration system, eco-friendly water solution, urban water conservation, commercial water harvesting, industrial water harvesting, domestic water harvesting system, stormwater management system, water saving technology, groundwater replenishment, sustainable water conservation',
+      'water harvesting system in india, rainwater harvesting system in india, water harvesting system, rainwater collection system, sustainable water management, ground water recharge system, rooftop rainwater harvesting, water storage tank',
     canonical:
       'https://www.inrainwaterharvesting.com/water-harvesting-system-in-india',
-    ogTitle:
-      'Water Harvesting System in India | GeoTech',
+    ogTitle: 'Water Harvesting System in India | GeoTech Ecosystem',
     ogDescription:
-      'Discover water harvesting systems in india for sustainable water collection, storage, and groundwater recharge. Reduce water scarcity, lower water bills, and support eco-friendly water conservation for residential, commercial, and industrial use.',
+      'Discover water harvesting systems in india for sustainable water collection, storage, and groundwater recharge.',
     ogUrl:
       'https://www.inrainwaterharvesting.com/water-harvesting-system-in-india',
-    twittertitle:
-      'Water Harvesting System in India | GeoTech',
+    twittertitle: 'Water Harvesting System in India | GeoTech Ecosystem',
     twitterdescription:
-      'Discover water harvesting systems in india for sustainable water collection, storage, and groundwater recharge. Reduce water scarcity, lower water bills, and support eco-friendly water conservation for residential, commercial, and industrial use.'
+      'Discover water harvesting systems in india for sustainable water collection, storage, and groundwater recharge.'
   }
   return (
     <>

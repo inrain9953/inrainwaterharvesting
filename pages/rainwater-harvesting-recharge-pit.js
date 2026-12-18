@@ -8,20 +8,20 @@ import StaticSchema from '@/components/Schema/StaticSchema'
 
 const RainwaterHarvestingRechargePit = () => {
   const data = {
-    title: 'Rainwater Harvesting Recharge Pit | GeoTech',
-    desc: 'Rainwater Harvesting Recharge Pit is an effective solution for collecting and filtering rainwater and directing it into the ground to support groundwater recharge and reduce surface runoff.',
+    title: 'Rainwater Harvesting Recharge Pit | GeoTech Ecosystem',
+    desc: 'Rainwater Harvesting Recharge Pit is an effective solution for collecting and filtering rainwater and directing it into the ground to support ground water recharge and reduce surface runoff.',
     keyword:
-      'rainwater harvesting recharge pit, recharge pit, rainwater recharge pit, recharge pit system, rainwater harvesting system, groundwater recharge, groundwater recharge pit, rainwater recharge system, rooftop rainwater harvesting, rainwater filtration system, rainwater harvesting solutions, water conservation, rainwater harvesting India',
+      'rainwater harvesting recharge pit, recharge pit, rainwater recharge pit, recharge pit system, rainwater harvesting system, groundwater recharge, groundwater recharge pit, rainwater recharge system, rooftop rainwater harvesting',
     canonical:
       'https://www.inrainwaterharvesting.com/rainwater-harvesting-recharge-pit',
-    ogTitle: 'Rainwater Harvesting Recharge Pit | GeoTech',
+    ogTitle: 'Rainwater Harvesting Recharge Pit | GeoTech Ecosystem',
     ogDescription:
       'Rainwater Harvesting Recharge Pit is an effective solution for collecting and filtering rainwater and directing it into the ground to support groundwater recharge and reduce surface runoff.',
     ogUrl:
       'https://www.inrainwaterharvesting.com/rainwater-harvesting-recharge-pit',
-    twittertitle: 'Rainwater Harvesting Recharge Pit | GeoTech',
+    twittertitle: 'Rainwater Harvesting Recharge Pit | GeoTech Ecosystem',
     twitterdescription:
-      'Rainwater Harvesting Recharge Pit is an effective solution for collecting and filtering rainwater and directing it into the ground to support groundwater recharge and reduce surface runoff.'
+      'Rainwater Harvesting Recharge Pit is an effective solution for collecting and filtering rainwater and directing it into the ground to support ground water recharge and reduce surface runoff.'
   }
   return (
     <>

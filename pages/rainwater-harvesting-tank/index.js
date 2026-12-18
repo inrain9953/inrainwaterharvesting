@@ -9,19 +9,17 @@ import Link from 'next/link'
 
 const RainwaterHarvestingtank = () => {
   const data = {
-    title: 'Rainwater Harvesting Tank | Sustainable Water Storage System',
+    title: 'Rainwater Harvesting Tank | Sustainable Water Management',
     desc: 'Explore rainwater harvesting tanks for efficient water storage and conservation. Learn about tank types, materials, installation options, and benefits for residential, commercial, and industrial water management.',
     keyword:
-      'rainwater harvesting tank, rainwater storage tank, water storage solutions, sustainable water storage, rainwater collection tank, underground rainwater tank, above ground water tank, HDPE rainwater tank, rainwater conservation system, water storage system, rooftop rainwater harvesting tank, commercial rainwater tank, industrial water storage tank, rainwater tank installation, eco-friendly water storage, water conservation tank, rainwater harvesting benefits, rainwater management system',
+      'rainwater harvesting tank, Sustainable Water Management, rainwater storage tank, sustainable water storage, rainwater harvesting system, water storage system, rooftop rainwater harvesting tank, commercial rainwater tank',
     canonical:
       'https://www.inrainwaterharvesting.com/rainwater-harvesting-tank',
-    ogTitle:
-      'Rainwater Harvesting Tank | Water Conservation & Storage Solution',
+    ogTitle: 'Rainwater Harvesting Tank | Sustainable Water Management',
     ogDescription:
       'Explore rainwater harvesting tanks for efficient water storage and conservation. Learn about tank types, materials, installation options, and benefits for residential, commercial, and industrial water management.',
     ogUrl: 'https://www.inrainwaterharvesting.com/rainwater-harvesting-tank',
-    twittertitle:
-      'Rainwater Harvesting Tank | Water Conservation & Storage Solution',
+    twittertitle: 'Rainwater Harvesting Tank | Sustainable Water Management',
     twitterdescription:
       'Explore rainwater harvesting tanks for efficient water storage and conservation. Learn about tank types, materials, installation options, and benefits for residential, commercial, and industrial water management.'
   }
@@ -67,55 +65,52 @@ const RainwaterHarvestingtank = () => {
                 {/* LEFT CONTENT */}
                 <div className='space-y-3 text-gray-600 text-base md:text-md leading-7 text-justify'>
                   <p>
-                    A rainwater harvesting tank is a vital component of any{' '}
+                    A rainwater harvesting tank is a vital component of any
+                    rainwater harvesting system , designed to store collected
+                    rainwater for future use. With growing concerns over water
+                    scarcity and rising utility costs, these tanks provide an
+                    efficient and sustainable way to conserve water for
+                    domestic, commercial, and industrial applications.
+                  </p>
+
+                  <p>
                     <Link
-                      href={'/rainwater-harvesting-system'}
+                      href={'/'}
                       className='font-semibold text-green-500 hover:text-sky-500'
                     >
-                      rainwater harvesting system
+                      Rainwater harvesting tanks
                     </Link>{' '}
-                    , designed to store collected rainwater for future use. With
-                    growing concerns over water scarcity and rising utility
-                    costs, these tanks provide an efficient and sustainable way
-                    to conserve water for domestic, commercial, and industrial
-                    applications.
+                    are available in various sizes, shapes, and materials to
+                    suit different requirements. Plastic tanks are lightweight,
+                    durable, and easy to install, making them ideal for
+                    residential use. On the other hand, concrete and steel tanks
+                    are preferred for large-scale commercial or industrial
+                    projects due to their high storage capacity and strength.
                   </p>
 
                   <p>
-                    Rainwater harvesting tanks are available in various sizes,
-                    shapes, and materials to suit different requirements. Common
-                    materials include plastic (HDPE), fiberglass, concrete, and
-                    steel. Plastic tanks are lightweight, durable, and easy to
-                    install, making them ideal for residential use. On the other
-                    hand, concrete and steel tanks are preferred for large-scale
-                    commercial or industrial projects due to their high storage
-                    capacity and strength.
-                  </p>
-
-                  <p>
-                    These tanks can be installed either above ground or
-                    underground. Above-ground tanks are easy to maintain and
-                    cost-effective, while underground tanks save space and
-                    maintain cooler water temperatures, reducing the risk of
-                    algae growth. The choice of installation depends on
-                    available space, budget, and water storage needs.
+                    These tanks can be installed above the ground or
+                    underground. Above-ground tanks are easier to maintain and
+                    usually cost less. Underground tanks save space and keep the
+                    water cooler, which helps reduce algae growth. The type of
+                    tank you choose depends on the available space, budget, and
+                    how much water you need to store.
                   </p>
 
                   <p>
                     A well-designed rainwater harvesting tank is usually
-                    connected to a filtration system that removes dirt, leaves,
-                    and other contaminants before water enters the tank. Many
-                    modern tanks also include features such as overflow control,
-                    first-flush devices, and level indicators to ensure
-                    efficient operation and water quality management.
+                    connected to a filter that removes dirt, leaves, and other
+                    impurities before the water enters the tank. Many modern
+                    tanks also have features like overflow control, first-flush
+                    devices, and water level indicators. These features help the
+                    system work properly and keep the stored water clean.
                   </p>
 
                   <p>
-                    The stored rainwater can be used for various purposes such
-                    as gardening, flushing toilets, washing vehicles, and even
-                    for drinking after proper purification. By using harvested
-                    rainwater, users can significantly reduce their dependence
-                    on municipal water supplies and groundwater sources.
+                    The stored rainwater can be used for gardening, toilet
+                    flushing, washing vehicles, and even drinking after proper
+                    treatment. Using collected rainwater helps reduce the need
+                    for municipal water supplies and ground water.
                   </p>
                 </div>
 
@@ -133,19 +128,14 @@ const RainwaterHarvestingtank = () => {
 
                   {/* Small Info Card */}
                   <div className='bg-sky-50 border border-sky-100 rounded-[28px] p-6 mt-6 shadow-md'>
-                    <h3 className='text-xl font-bold text-sky-700 mb-3'>
+                    <h2 className='text-xl font-bold text-sky-700 mb-3'>
                       Sustainable Water Management
-                    </h3>
+                    </h2>
 
                     <p className='text-gray-600 leading-7'>
-                      <Link
-                        href={'/'}
-                        className='font-semibold text-green-500 hover:text-sky-500'
-                      >
-                        Rainwater harvesting
-                      </Link>{' '}
-                      helps conserve water, reduce groundwater dependency, and
-                      support eco-friendly urban development.
+                      Rainwater harvesting helps conserve water, reduce
+                      groundwater dependency, and support eco-friendly urban
+                      development.
                     </p>
                   </div>
 

@@ -15,17 +15,15 @@ export default function RainwaterHarvestingSolutionForIndustriesLocationPage ({
   const subheading = 'Rainwater Harvesting Company'
   const page = 'rainwater-harvesting-solution-for-industries'
   const data = {
-    title: `${heading} in ${city.city}` + ' ' + '|' + ' ' + 'GeoTech Ecosystem',
-    desc: `Get the best ${heading} in ${city.city}. We have high-quality ${heading} for your requirement. Our ${heading} Service Provider in ${city.city} will help you & easy to install. Contact now`,
+    title: `${heading} in ${city.city}`,
+    desc: `Get the best ${heading} in ${city.city}. We have high-quality Rainwater Harvesting Solution for your requirement.`,
     keyword: `${heading} in ${city.city}, ${subheading} in ${city.city}, Rainwater Harvesting Tank in ${city.city}, Polymer Type Rainwater Harvesting System in ${city.city}, Storm water Management in ${city.city}`,
     canonical: `https://www.inrainwaterharvesting.com/${page}/${slug}`,
-    ogTitle:
-      `${heading} in ${city.city}` + ' ' + '|' + ' ' + 'GeoTech Ecosystem',
-    ogDescription: `Get the best ${heading} in ${city.city}. We have high-quilt ${heading} for your need & requirement. Our ${heading} Service Provider in ${city.city} will help you & easy to install. Contact now`,
+    ogTitle: `${heading} in ${city.city}`,
+    ogDescription: `Get the best ${heading} in ${city.city}. We have high-quality Rainwater Harvesting Solution for your requirement.`,
     ogUrl: `https://www.inrainwaterharvesting.com/${page}/${slug}`,
-    twittertitle:
-      `${heading} in ${city.city}` + ' ' + '|' + ' ' + 'GeoTech Ecosystem',
-    twitterdescription: `Get the best ${heading} in ${city.city}. We have high-quilt ${heading} for your need & requirement. Our ${heading} Service Provider in ${city.city} will help you & easy to install. Contact now`
+    twittertitle: `${heading} in ${city.city}`,
+    twitterdescription: `Get the best ${heading} in ${city.city}. We have high-quality Rainwater Harvesting Solution for your requirement.`
   }
   return (
     <>
@@ -78,23 +76,22 @@ export default function RainwaterHarvestingSolutionForIndustriesLocationPage ({
                     {/* INTRO */}
                     <div className='bg-white border space-y-3 border-slate-200 rounded-[32px] p-6 md:p-10 shadow-lg'>
                       <p className='text-gray-700 text-[15px] md:text-md leading-7 text-justify'>
-                        {heading} in {city.city} is an eco-friendly and
-                        sustainable method of collecting and storing rainwater
-                        for future use. With the increasing water scarcity in
-                        urban areas like {city.city}, implementing a rainwater
-                        harvesting system has become crucial. Noida, a
-                        fast-developing city in Uttar Pradesh, faces water
-                        shortages due to overexploitation of groundwater and
-                        inadequate rainfall. Therefore, adopting it can help
-                        alleviate the water crisis and ensure a sustainable
-                        water supply.
+                        {heading} in {city.city} is a simple and eco-friendly
+                        way to collect and store rainwater for future use. As
+                        water shortages are becoming a concern in cities like{' '}
+                        {city.city}, installing rainwater harvesting systems is
+                        becoming more important. These systems help industries
+                        save water and reduce their dependence on other water
+                        sources. They also help manage water shortages and
+                        support a steady water supply for the future.
                       </p>
                     </div>
 
                     {/* CHOOSING SUPPLIER */}
                     <div className='bg-white border border-slate-200 rounded-[32px] p-6 md:p-10 shadow-lg'>
                       <h2 className='text-2xl md:text-3xl font-bold text-slate-900 mb-3'>
-                        Benefits of {heading} in {city.city}
+                        Benefits of Rainwater Harvesting for Industries in{' '}
+                        {city.city}
                       </h2>
 
                       <ul className='space-y-3'>
@@ -104,12 +101,13 @@ export default function RainwaterHarvestingSolutionForIndustriesLocationPage ({
                             <span className='font-semibold text-slate-900'>
                               Water Conservation:
                             </span>{' '}
-                            {heading} in {city.city} also aids in water
-                            conservation. By capturing Rainwater, it can be used
-                            for various non-potable purposes such as irrigation,
-                            washing cars, flushing toilets, and cleaning. This
-                            reduces the demand for freshwater and contributes to
-                            water conservation efforts.
+                            Rainwater Harvesting for Industries in {city.city}{' '}
+                            also aids in water conservation. By capturing
+                            Rainwater, it can be used for various non-potable
+                            purposes such as irrigation, washing cars, flushing
+                            toilets, and cleaning. This reduces the demand for
+                            freshwater and contributes to water conservation
+                            efforts.
                           </p>
                         </li>
 
@@ -146,29 +144,26 @@ export default function RainwaterHarvestingSolutionForIndustriesLocationPage ({
                       </ul>
 
                       <p className='text-gray-700 text-[15px] mt-5 md:text-md leading-7 text-justify'>
-                        We are offering a{' '}
+                        We provide a{' '}
                         <Link
                           href={'/'}
                           className='font-semibold text-blue-600 hover:text-green-600'
                         >
                           {heading} in {city.city}
-                        </Link>
-                        , that is an efficient, and sustainable approach to
-                        water management. These systems can be easily tailored
-                        to meet the particular requirements of different
-                        applications and structures. These systems have the
-                        ability to capture, store, and utilize rainwater
-                        efficiently, modular rainwater harvesting systems
-                        contribute to water conservation, cost savings, and
-                        environmental sustainability. You can join us to learn
-                        more about our offerings.
+                        </Link>{' '}
+                        to help industries manage water more efficiently. These
+                        systems can be designed to meet the needs of different
+                        industries and buildings. They collect, store, and reuse
+                        rainwater, helping save water, reduce costs, and protect
+                        the environment. Get in touch with us to learn more
+                        about our solutions.
                       </p>
                     </div>
 
                     {/* BEST CHOICE */}
                     <div className='bg-gradient-to-r from-sky-600 to-cyan-600 rounded-[32px] p-6 md:p-10 text-white shadow-2xl'>
                       <h2 className='text-2xl md:text-3xl font-bold mb-3'>
-                        Best Choice for {heading} in {city.city}
+                        Best {heading} in {city.city}
                       </h2>
 
                       <p className='leading-7 text-slate-100 text-[16px] md:text-md'>
@@ -204,17 +199,19 @@ export default function RainwaterHarvestingSolutionForIndustriesLocationPage ({
                     {/* INFO CARD */}
                     <div className='bg-gradient-to-br from-sky-50 to-cyan-50 border border-sky-100 rounded-[32px] p-7 shadow-lg'>
                       <span className='inline-flex px-4 py-2 rounded-full bg-sky-100 text-sky-700 text-sm font-semibold mb-4'>
-                        Sustainable Water Management
+                        GeoTech Ecosystem
                       </span>
 
-                      <h3 className='text-2xl font-bold text-slate-900 mb-3'>
+                      <h2 className='text-2xl font-bold text-slate-900 mb-3'>
                         {subheading} in {city.city}
-                      </h3>
+                      </h2>
 
                       <p className='text-gray-700 leading-7'>
-                        {subheading} in {city.city} helps conserve water, reduce
-                        groundwater dependency, and support eco-friendly urban
-                        development.
+                        {subheading} in {city.city} helps you to build a
+                        sustainable water management system. GeoTech Ecosystem
+                        is the leading rainwater harvesting company in{' '}
+                        {city.city}, offering high-quality products and
+                        services.
                       </p>
                     </div>
 

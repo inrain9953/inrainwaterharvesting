@@ -23,7 +23,6 @@ function generateSiteMap () {
     '/rooftop-rainwater-harvesting',
     '/polymer-type-rainwater-harvesting-system',
     '/storm-water-management-company',
-    '/new-technology-of-rainwater-harvesting',
     '/ground-water-recharge-system',
     '/modular-rainwater-harvesting-tanks-supplier',
     '/new-generation-of-rainwater-harvesting',
@@ -135,20 +134,6 @@ function generateSiteMap () {
       <url>
         <loc>
           ${BASE_URL}/storm-water-management-company/${city.slug}
-        </loc>
-        <lastmod>${daily}</lastmod>
-        <changefreq>daily</changefreq>
-        <priority>0.75</priority>
-      </url>
-    `
-  ).join('')
-
-  // New Technology of Rainwater Harvesting Location Dynamic pages
-  const NewTechnologyOfRWH = CityData.map(
-    city => `
-      <url>
-        <loc>
-          ${BASE_URL}/new-technology-of-rainwater-harvesting/${city.slug}
         </loc>
         <lastmod>${daily}</lastmod>
         <changefreq>daily</changefreq>
@@ -312,7 +297,6 @@ function generateSiteMap () {
     ${RooftopRWH}
     ${PolymerTypeRWHSystem}
     ${StormWaterManagementCompany}
-    ${NewTechnologyOfRWH}
     ${GroundWaterRechargeSystem}
     ${ModularRWHTankSupplier}
     ${NewGenerationOfRWH}

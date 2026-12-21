@@ -311,11 +311,6 @@ export const serviceData = [
     img: '/storm-water-management-companies.jpg'
   },
   {
-    title: 'New Technology of Rainwater Harvesting',
-    link: '/new-technology-of-rainwater-harvesting',
-    img: '/new-technology-of-rainwater-harvesting.jpg'
-  },
-  {
     title: 'Ground Water Recharge System',
     link: '/ground-water-recharge-system',
     img: '/ground-water-recharge-system.jpg'

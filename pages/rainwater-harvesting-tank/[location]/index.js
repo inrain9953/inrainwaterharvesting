@@ -18,11 +18,11 @@ export default function RainwaterHarvestingTankLocationPage ({ city, slug }) {
     canonical: `https://www.inrainwaterharvesting.com/${page}/${slug}`,
     ogTitle:
       `${heading} in ${city.city}` + ' ' + '|' + ' ' + 'GeoTech Ecosystem',
-    ogDescription: `Get the best ${heading} in ${city.city}. We have high-quilt ${heading} for your need & requirement. Contact now`,
+    ogDescription: `Get the best ${heading} in ${city.city}. We have high-quality ${heading} for your requirement. Contact now`,
     ogUrl: `https://www.inrainwaterharvesting.com/${page}/${slug}`,
     twittertitle:
       `${heading} in ${city.city}` + ' ' + '|' + ' ' + 'GeoTech Ecosystem',
-    twitterdescription: `Get the best ${heading} in ${city.city}. We have high-quilt ${heading} for your need & requirement. Contact now`
+    twitterdescription: `Get the best ${heading} in ${city.city}. We have high-quality ${heading} for your requirement. Contact now`
   }
   return (
     <>

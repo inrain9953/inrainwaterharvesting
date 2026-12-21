@@ -12,17 +12,15 @@ export default function ModularRWHTankSupplierLocationPage ({ city, slug }) {
   const subheading = 'Rainwater Harvesting System'
   const page = 'modular-rainwater-harvesting-tanks-supplier'
   const data = {
-    title: `${heading} in ${city.city}` + ' ' + '|' + ' ' + 'GeoTech Ecosystem',
-    desc: `Get the best ${heading} in ${city.city}. We have high-quality ${heading} for your requirement. Our ${heading} Service Provider in ${city.city} will help you & easy to install. Contact now`,
+    title: `${heading} in ${city.city}`,
+    desc: `Get the best ${heading} in ${city.city}. We have high-quality Rainwater Harvesting Tanks for your requirement. Contact now`,
     keyword: `${heading} in ${city.city}, ${subheading} in ${city.city}, Rainwater Harvesting Tank in ${city.city}, Polymer Type Rainwater Harvesting System in ${city.city}, Storm water Management in ${city.city}`,
     canonical: `https://www.inrainwaterharvesting.com/${page}/${slug}`,
-    ogTitle:
-      `${heading} in ${city.city}` + ' ' + '|' + ' ' + 'GeoTech Ecosystem',
-    ogDescription: `Get the best ${heading} in ${city.city}. We have high-quilt ${heading} for your need & requirement. Our ${heading} Service Provider in ${city.city} will help you & easy to install. Contact now`,
+    ogTitle: `${heading} in ${city.city}`,
+    ogDescription: `Get the best ${heading} in ${city.city}. We have high-quality Rainwater Harvesting Tanks for your requirement. Contact now`,
     ogUrl: `https://www.inrainwaterharvesting.com/${page}/${slug}`,
-    twittertitle:
-      `${heading} in ${city.city}` + ' ' + '|' + ' ' + 'GeoTech Ecosystem',
-    twitterdescription: `Get the best ${heading} in ${city.city}. We have high-quilt ${heading} for your need & requirement. Our ${heading} Service Provider in ${city.city} will help you & easy to install. Contact now`
+    twittertitle: `${heading} in ${city.city}`,
+    twitterdescription: `Get the best ${heading} in ${city.city}. We have high-quality Rainwater Harvesting Tanks for your requirement. Contact now`
   }
   return (
     <>
@@ -188,8 +186,8 @@ export default function ModularRWHTankSupplierLocationPage ({ city, slug }) {
                         providing top-quality products and services. With
                         extensive experience and expertise, we offer customized
                         solutions, durable tanks, efficient filters, and
-                        reliable pumps. Trust GeoTech Ecosystem for all your rainwater
-                        harvesting needs.
+                        reliable pumps. Trust GeoTech Ecosystem for all your
+                        rainwater harvesting needs.
                       </p>
                     </div>
                   </div>

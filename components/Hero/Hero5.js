@@ -75,7 +75,7 @@ const Hero5 = () => {
           <div className='bg-white rounded-[32px] overflow-hidden shadow-md border border-slate-200 hover:shadow-2xl transition-all duration-300 group'>
             <div className='overflow-hidden'>
               <Image
-                src='/new-technology-of-rainwater-harvesting.jpg'
+                src='/new-generation-of-rainwater-harvesting.jpg'
                 alt='Module Image'
                 width={500}
                 height={350}
@@ -85,10 +85,10 @@ const Hero5 = () => {
 
             <div className='p-6'>
               <Link
-                href='/new-technology-of-rainwater-harvesting'
+                href='/new-generation-of-rainwater-harvesting'
                 className='text-lg font-semibold text-gray-900 hover:text-sky-600 transition'
               >
-                New Technology of Rainwater Harvesting
+                New Generation of Rainwater Harvesting
               </Link>
             </div>
           </div>

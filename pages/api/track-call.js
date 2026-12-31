@@ -12,19 +12,13 @@ export default async function handler (req, res) {
     const referrer = req.headers.referer || ''
     const page = req.body.page
 
-    const result = await CallClickSchema.updateOne(
-      { ip },
-      {
-        $setOnInsert: {
-          ip,
-          userAgent,
-          referrer,
-          page,
-          clickedAt: new Date()
-        }
-      },
-      { upsert: true }
-    )
+    const result = await CallClickSchema.create({
+      ip,
+      userAgent,
+      referrer,
+      page,
+      clickedAt: new Date()
+    })
     const alreadyExisted = result !== null
     res.json({ success: true, saved: !alreadyExisted })
   } catch (err) {

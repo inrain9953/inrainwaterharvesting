@@ -23,11 +23,9 @@ export default async function handler (req, res) {
           clickedAt: new Date()
         }
       },
-      { upsert: true, new: false } // new: false -> null if it just inserted
+      { upsert: true }
     )
-
     const alreadyExisted = result !== null
-
     res.json({ success: true, saved: !alreadyExisted })
   } catch (err) {
     console.error(err)

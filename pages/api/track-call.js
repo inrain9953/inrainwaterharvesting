@@ -11,8 +11,8 @@ export default async function handler (req, res) {
     const userAgent = req.headers['user-agent']
     const referrer = req.headers.referer || ''
     const page = req.body.page
-
-    const result = await CallClickSchema.findOneAndUpdate(
+    
+    const result = await CallClickSchema.updateOne(
       { ip },
       {
         $setOnInsert: {

@@ -12,7 +12,7 @@ export default async function handler (req, res) {
     const referrer = req.headers.referer || ''
     const page = req.body.page
 
-    const result = await whatsappSchema.findOneAndUpdate(
+    const result = await whatsappSchema.updateOne(
       { ip },
       {
         $setOnInsert: {
